@@ -169,7 +169,7 @@
   "aggregateRating": {
     "@type": "AggregateRating",
     "ratingValue": "4.9",
-    "reviewCount": "152",
+    "reviewCount": "50",
     "bestRating": "5",
     "worstRating": "1"
   }
@@ -769,13 +769,12 @@ h1.hero em { font-style: italic; color: var(--ms-blue); }
   font-size: 11px; font-weight: 800; background: linear-gradient(135deg, #FE2C55, #E11D48); color: #FFF; padding: 4px 12px; border-radius: 100px; text-transform: uppercase; letter-spacing: 0.04em;
 }
 .tiktok-player-box {
-  background: rgba(0, 0, 0, 0.4);
+  background: rgba(0, 0, 0, 0.45);
   border: 1px solid rgba(255, 255, 255, 0.12);
   border-radius: 18px;
-  padding: 28px 20px;
+  padding: 12px;
   text-align: center;
-  margin-bottom: 16px;
-  min-height: 250px;
+  margin-bottom: 14px;
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -928,6 +927,73 @@ h1.hero em { font-style: italic; color: var(--ms-blue); }
         justify-content: center;
       }
     }
+    /* MINI-BANNER CARRUSEL SUPERIOR OFFICE */
+    .trust-ticker-wrap {
+      background: #ffffff;
+      border: 1.5px solid #FED7AA;
+      border-left: 4px solid #D83B01;
+      border-radius: 14px;
+      padding: 10px 0 12px;
+      margin: 0 0 18px;
+      box-shadow: 0 4px 16px -4px rgba(216, 59, 1, 0.14);
+      overflow: hidden;
+    }
+    .trust-ticker-head {
+      display: flex; align-items: center; justify-content: space-between; gap: 8px;
+      padding: 0 14px 8px; border-bottom: 1px solid #FFEDD5; margin-bottom: 10px; flex-wrap: wrap;
+    }
+    .trust-ticker-eyebrow {
+      display: inline-flex; align-items: center; gap: 6px;
+      font-family: 'Outfit', sans-serif; font-size: 11px; font-weight: 900;
+      text-transform: uppercase; letter-spacing: 0.06em; color: #C2410C;
+    }
+    .trust-ticker-eyebrow .pulse-dot {
+      width: 7px; height: 7px; border-radius: 50%; background: #D83B01;
+      box-shadow: 0 0 0 3px rgba(216, 59, 1, 0.22); flex-shrink: 0;
+    }
+    .trust-ticker-sub { font-size: 11px; font-weight: 700; color: #475569; }
+    .trust-marquee {
+      position: relative; overflow-x: auto; scroll-snap-type: x mandatory;
+      scroll-behavior: smooth; scrollbar-width: none; -ms-overflow-style: none; padding: 0 14px;
+    }
+    .trust-marquee::-webkit-scrollbar { display: none; }
+    .trust-marquee-track { display: flex; gap: 10px; }
+    .trust-chip-card {
+      scroll-snap-align: start; display: flex; align-items: center; gap: 9px;
+      background: #F8FAFC; border: 1px solid #E2E8F0; border-radius: 10px;
+      padding: 9px 13px; flex: 0 0 82%; min-width: 240px;
+    }
+    @media (min-width: 640px) { .trust-chip-card { flex: 0 0 46%; } }
+    @media (min-width: 1024px) {
+      .trust-marquee { overflow-x: visible; }
+      .trust-marquee-track { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+      .trust-chip-card { flex: unset; min-width: 0; }
+    }
+    .trust-chip-icon { font-size: 18px; flex-shrink: 0; }
+    .trust-chip-text { font-size: 11.8px; line-height: 1.35; color: #334155; }
+    .trust-chip-text strong { display: block; font-size: 12px; color: #0F172A; margin-bottom: 1px; }
+
+    .tiktok-embed-frame {
+      width: 100%; height: 360px; border: none; border-radius: 12px;
+      background: #0B1120; margin-bottom: 10px;
+    }
+    .office-price-old {
+      font-size: 13px; color: #EF4444; text-decoration: line-through;
+      font-weight: 700; margin-right: 6px;
+    }
+    .office-save-pill {
+      font-size: 10px; font-weight: 800; background: #FFEDD5;
+      color: #C2410C; padding: 2px 8px; border-radius: 100px;
+    }
+    .prod-card { border-color: #FED7AA !important; }
+    .prod-card.featured { border-color: #D83B01 !important; border-width: 2.5px !important; }
+    .reviews-footer-badge {
+      display: flex; align-items: center; justify-content: center; gap: 8px; flex-wrap: wrap;
+      background: #FFFBEB; border: 1px solid #FDE68A; border-radius: 12px;
+      padding: 10px 16px; margin: 16px 0; font-size: 13px; font-weight: 700; color: #92400E;
+      text-decoration: none; transition: transform .15s ease;
+    }
+    .reviews-footer-badge:hover { transform: translateY(-2px); }
 </style>
 </head>
 <body>
@@ -951,6 +1017,68 @@ h1.hero em { font-style: italic; color: var(--ms-blue); }
     <span>Pedir por WhatsApp</span>
   </a>
 </header>
+
+<!-- MINI-BANNER CARRUSEL DE SEGURIDAD OFFICE -->
+<div class="trust-ticker-wrap" aria-label="Garantía y seguridad JNxKeys Office">
+  <div class="trust-ticker-head">
+    <div class="trust-ticker-eyebrow">
+      <span class="pulse-dot"></span>
+      <span>🛡️ COMPRA 100% SEGURA · ENTREGA INMEDIATA</span>
+    </div>
+    <div class="trust-ticker-sub">Empresa formal · +2 años</div>
+  </div>
+  <div class="trust-marquee" id="trustMarqueeOffice">
+    <div class="trust-marquee-track">
+      <div class="trust-chip-card">
+        <span class="trust-chip-icon">🔑</span>
+        <div class="trust-chip-text">
+          <strong>Envío directo</strong>
+          Clave o activación por WhatsApp o correo según tu solicitud
+        </div>
+      </div>
+      <div class="trust-chip-card">
+        <span class="trust-chip-icon">🚫</span>
+        <div class="trust-chip-text">
+          <strong>Cero contraseñas</strong>
+          Jamás pedimos tu clave personal ni acceso remoto a tu PC
+        </div>
+      </div>
+      <div class="trust-chip-card">
+        <span class="trust-chip-icon">🤝</span>
+        <div class="trust-chip-text">
+          <strong>No desaparecemos</strong>
+          Buscamos ser tus socios en tecnología · Trato directo
+        </div>
+      </div>
+      <div class="trust-chip-card">
+        <span class="trust-chip-icon">🛡️</span>
+        <div class="trust-chip-text">
+          <strong>Garantía asegurada</strong>
+          Respaldo total en tu suscripción anual o licencia permanente
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<script>
+(function(){
+  var el = document.getElementById('trustMarqueeOffice');
+  if (!el) return;
+  var paused = false;
+  el.addEventListener('touchstart', function(){ paused = true; }, {passive: true});
+  el.addEventListener('mouseenter', function(){ paused = true; });
+  el.addEventListener('mouseleave', function(){ paused = false; });
+  setInterval(function(){
+    if (paused || el.scrollWidth <= el.clientWidth + 4) return;
+    var step = el.querySelector('.trust-chip-card').offsetWidth + 10;
+    if (el.scrollLeft + el.clientWidth >= el.scrollWidth - 8) {
+      el.scrollTo({ left: 0, behavior: 'smooth' });
+    } else {
+      el.scrollBy({ left: step, behavior: 'smooth' });
+    }
+  }, 2000);
+})();
+</script>
 <div class="topnav">
     <button class="back-btn" onclick="window.location.href='/index.html'">← Inicio </button>
     <div class="step-pill">1 de 3</div>
@@ -978,13 +1106,9 @@ h1.hero em { font-style: italic; color: var(--ms-blue); }
         </div>
 
         <div class="tiktok-player-box">
-          <div class="tiktok-play-icon">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
-          </div>
-          <div class="tiktok-video-title">Microsoft 365 en TikTok</div>
-          <div class="tiktok-video-sub">Video oficial @jnxkeys · Ver tutorial</div>
-          <a class="tiktok-main-play-btn" href="https://www.tiktok.com/@jnxkeys/video/7680526617315249415" target="_blank">
-            ▶ Reproducir Video
+          <iframe class="tiktok-embed-frame" src="https://www.tiktok.com/embed/v2/7680526617315249415" loading="lazy" allow="encrypted-media;" allowfullscreen title="Microsoft 365 en TikTok"></iframe>
+          <a class="tiktok-main-play-btn" href="https://www.tiktok.com/@jnxkeys/video/7680526617315249415" target="_blank" rel="noopener">
+            ▶ Ver Video en @jnxkeys ↗
           </a>
         </div>
 
@@ -1025,6 +1149,7 @@ h1.hero em { font-style: italic; color: var(--ms-blue); }
       </div>
       <div class="price-row">
         <div>
+          <div style="margin-bottom:2px;"><span class="office-price-old">S/ 239</span><span class="office-save-pill">-58%</span></div>
           <div class="price-num"><sup>S/</sup>100</div>
         </div>
         <div style="display:flex; align-items:center; gap:8px;">
@@ -1096,6 +1221,7 @@ h1.hero em { font-style: italic; color: var(--ms-blue); }
       </div>
       <div class="price-row">
         <div>
+          <div style="margin-bottom:2px;"><span class="office-price-old">S/ 450</span><span class="office-save-pill">-89%</span></div>
           <div class="price-num"><sup>S/</sup>50</div>
         </div>
         <div style="display:flex; align-items:center; gap:8px;">
@@ -1130,6 +1256,7 @@ h1.hero em { font-style: italic; color: var(--ms-blue); }
       </div>
       <div class="price-row">
         <div>
+          <div style="margin-bottom:2px;"><span class="office-price-old">S/ 699</span><span class="office-save-pill">-90%</span></div>
           <div class="price-num"><sup>S/</sup>70</div>
         </div>
         <div style="display:flex; align-items:center; gap:8px;">
@@ -1142,6 +1269,8 @@ h1.hero em { font-style: italic; color: var(--ms-blue); }
     </div>
 
   </div>
+
+  <a href="/opiniones/" class="reviews-footer-badge">⭐ Clientes satisfechos en todo Perú (+50 usuarios activos · +2 años) · Ver opiniones ↗</a>
 
   <!-- COMPARE -->
   <div class="compare-note">
