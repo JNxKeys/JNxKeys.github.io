@@ -46,7 +46,7 @@
   "aggregateRating": {
     "@type": "AggregateRating",
     "ratingValue": "4.9",
-    "reviewCount": "112",
+    "reviewCount": "50",
     "bestRating": "5",
     "worstRating": "1"
   }
@@ -406,6 +406,173 @@ h1.hero em { font-style: italic; color: var(--gpt); }
         justify-content: center;
       }
     }
+
+    /* MINI-BANNER SEGURIDAD CHATGPT */
+    .trust-ticker-wrap {
+      margin: 0 0 18px;
+      background: linear-gradient(135deg, #ECFDF5 0%, #F0FDF4 100%);
+      border: 1.5px solid #A7F3D0;
+      border-radius: 16px;
+      padding: 10px 12px;
+      overflow: hidden;
+    }
+    .trust-ticker-track {
+      display: flex;
+      gap: 10px;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      scrollbar-width: none;
+      -ms-overflow-style: none;
+    }
+    .trust-ticker-track::-webkit-scrollbar { display: none; }
+    .trust-chip-card {
+      flex: 0 0 82%;
+      scroll-snap-align: start;
+      background: #FFFFFF;
+      border: 1px solid #D1FAE5;
+      border-radius: 12px;
+      padding: 10px 12px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      box-shadow: 0 4px 12px rgba(16, 163, 127, 0.06);
+    }
+    @media (min-width: 768px) {
+      .trust-ticker-track { display: grid; grid-template-columns: repeat(4, 1fr); overflow: visible; }
+      .trust-chip-card { flex: unset; min-width: 0; }
+    }
+    .trust-chip-icon { font-size: 18px; flex-shrink: 0; }
+    .trust-chip-text { font-size: 11.8px; line-height: 1.35; color: #334155; }
+    .trust-chip-text strong { display: block; font-size: 12px; color: #0F172A; margin-bottom: 1px; }
+
+    .tiktok-embed-frame {
+      width: 100%; height: 360px; border: none; border-radius: 12px;
+      background: #0B1120; margin-bottom: 10px;
+    }
+
+    /* TARJETA SAAS CHATGPT PLUS */
+    .gpt-card-wrap {
+      max-width: 580px;
+      margin: 0 auto 22px;
+    }
+    .prod-card {
+      background: #FFFFFF !important;
+      border: 2.5px solid #10A37F !important;
+      border-radius: 20px !important;
+      padding: 0 22px 22px !important;
+      display: flex !important;
+      flex-direction: column !important;
+      justify-content: space-between !important;
+      box-shadow: 0 18px 40px -10px rgba(16, 163, 127, 0.22) !important;
+      cursor: pointer;
+      position: relative;
+      overflow: hidden;
+      transition: transform .2s ease, box-shadow .2s ease !important;
+    }
+    .prod-card:hover {
+      transform: translateY(-4px) !important;
+      box-shadow: 0 22px 44px -8px rgba(16, 163, 127, 0.28) !important;
+    }
+    .gpt-popular-ribbon {
+      background: linear-gradient(90deg, #10A37F, #059669);
+      color: #FFFFFF; font-family: 'Outfit', sans-serif; font-size: 11px;
+      font-weight: 900; text-transform: uppercase; letter-spacing: 0.06em;
+      text-align: center; padding: 9px 12px; margin: 0 -22px 18px;
+    }
+    .gpt-head-row { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; margin-bottom: 10px; }
+    .gpt-title { font-family: 'Outfit', sans-serif; font-weight: 900; font-size: 22px; color: #0F172A; line-height: 1.2; }
+    .gpt-sub { font-size: 12.5px; color: #64748B; font-weight: 500; margin-top: 3px; }
+    .gpt-anchor { background: #ECFDF5; border: 1px solid #A7F3D0; border-radius: 8px; padding: 4px 9px; text-align: right; flex-shrink: 0; }
+    .gpt-anchor-lbl { font-size: 8.5px; font-weight: 800; color: #065F46; text-transform: uppercase; display: block; }
+    .gpt-anchor-val { font-size: 11px; font-weight: 900; color: #10A37F; }
+
+    .gpt-price-box { margin: 6px 0 16px; padding-bottom: 14px; border-bottom: 1px solid #F1F5F9; }
+    .gpt-save-pill { font-size: 10.5px; font-weight: 800; background: #D1FAE5; color: #065F46; padding: 3px 9px; border-radius: 100px; display: inline-block; margin-bottom: 6px; }
+    .gpt-price-main { display: flex; align-items: baseline; gap: 5px; margin-top: 2px; }
+    .gpt-price-big { font-family: 'Outfit', sans-serif; font-weight: 900; font-size: 38px; color: #10A37F; line-height: 1; }
+    .gpt-price-period { font-size: 13.5px; font-weight: 600; color: #64748B; }
+
+    .gpt-checklist { list-style: none; padding: 0; margin: 0 0 16px; display: flex; flex-direction: column; gap: 9px; }
+    .gpt-checklist li { display: flex; align-items: flex-start; gap: 8px; font-size: 13.5px; line-height: 1.45; color: #334155; font-weight: 500; }
+    .gpt-checklist li .chk {
+      display: inline-flex; align-items: center; justify-content: center; width: 18px; height: 18px;
+      border-radius: 50%; background: #D1FAE5; color: #10A37F; font-size: 11px; font-weight: 900; flex-shrink: 0; margin-top: 2px;
+    }
+    .gpt-note-muted { font-size: 12px; color: #065F46; background: #ECFDF5; padding: 8px 10px; border-radius: 8px; margin-bottom: 14px; font-weight: 600; }
+    .gpt-cta-row { display: flex; align-items: center; gap: 8px; margin-top: auto; padding-top: 4px; }
+    .gpt-cta-btn {
+      flex: 1; background: #10A37F; color: #FFFFFF; font-family: 'Outfit', sans-serif;
+      font-weight: 800; font-size: 14px; text-align: center; padding: 12px 16px;
+      border-radius: 12px; transition: background .15s ease;
+    }
+    .prod-card:hover .gpt-cta-btn { background: #059669; }
+
+    .reviews-footer-badge {
+      display: flex; align-items: center; justify-content: center; gap: 8px; flex-wrap: wrap;
+      background: #FFFBEB; border: 1px solid #FDE68A; border-radius: 12px;
+      padding: 10px 16px; margin: 16px 0; font-size: 13px; font-weight: 700; color: #92400E;
+      text-decoration: none; transition: transform .15s ease;
+    }
+    .reviews-footer-badge:hover { transform: translateY(-2px); }
+
+    /* COMPARATIVA CHATGPT GRATIS VS PLUS */
+    .gpt-compare-card {
+      background: #FFFFFF;
+      border: 1.5px solid #E2E8F0;
+      border-radius: 20px;
+      padding: 22px 20px;
+      margin: 22px 0;
+      box-shadow: 0 10px 28px -10px rgba(15, 23, 42, 0.08);
+    }
+    .gpt-compare-head h2 {
+      font-family: 'Outfit', sans-serif;
+      font-size: 19px;
+      font-weight: 900;
+      color: #0F172A;
+      margin: 0;
+    }
+    .gpt-compare-head p {
+      font-size: 12.5px;
+      color: #64748B;
+      margin: 2px 0 14px;
+    }
+    .gpt-compare-scroll {
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      border: 1px solid #E2E8F0;
+      border-radius: 14px;
+    }
+    .gpt-compare-table {
+      width: 100%;
+      min-width: 480px;
+      border-collapse: collapse;
+      font-size: 13px;
+      text-align: left;
+    }
+    .gpt-compare-table th,
+    .gpt-compare-table td {
+      padding: 12px 14px;
+      border-bottom: 1px solid #F1F5F9;
+      vertical-align: middle;
+    }
+    .gpt-compare-table thead th {
+      background: #F8FAFC;
+      font-family: 'Outfit', sans-serif;
+      font-weight: 800;
+      color: #0F172A;
+      font-size: 13px;
+    }
+    .gpt-compare-table thead th.col-plus {
+      background: #ECFDF5;
+      color: #065F46;
+      border-bottom: 2px solid #10A37F;
+    }
+    .gpt-compare-table tbody tr:last-child td { border-bottom: none; }
+    .gpt-compare-table tbody td:first-child { font-weight: 700; color: #334155; width: 34%; }
+    .gpt-compare-table td.col-plus { background: #F7FEFB; }
+    .cmp-sub-price { display: block; font-size: 11.5px; font-weight: 700; color: #64748B; margin-top: 2px; }
+    .col-plus .cmp-sub-price { color: #10A37F; }
+    .cmp-yes { color: #15803D; font-weight: 700; }
 </style>
 </head>
 <body>
@@ -429,17 +596,52 @@ h1.hero em { font-style: italic; color: var(--gpt); }
     <span>Pedir por WhatsApp</span>
   </a>
 </header>
+
+<!-- MINI-BANNER CARRUSEL DE SEGURIDAD CHATGPT -->
+<div class="trust-ticker-wrap" aria-label="Garantías ChatGPT Plus JNxKeys">
+  <div class="trust-ticker-track" id="gptTrustTrack">
+    <div class="trust-chip-card">
+      <div class="trust-chip-icon">🔑</div>
+      <div class="trust-chip-text">
+        <strong>En tu propia cuenta OpenAI</strong>
+        Historial y chats 100% privados, sin compartir
+      </div>
+    </div>
+    <div class="trust-chip-card">
+      <div class="trust-chip-icon">⚡</div>
+      <div class="trust-chip-text">
+        <strong>Activación en minutos</strong>
+        Entrega rápida vía WhatsApp o correo
+      </div>
+    </div>
+    <div class="trust-chip-card">
+      <div class="trust-chip-icon">🛡️</div>
+      <div class="trust-chip-text">
+        <strong>Garantía todo el mes</strong>
+        Soporte directo ante cualquier inconveniente
+      </div>
+    </div>
+    <div class="trust-chip-card">
+      <div class="trust-chip-icon">📲</div>
+      <div class="trust-chip-text">
+        <strong>Pago fácil en Perú</strong>
+        Yape, Plin o transferencia (+ Western Union)
+      </div>
+    </div>
+  </div>
+</div>
+
 <div class="topnav">
     <button class="back-btn" onclick="window.location.href='/index.html'">← Inicio </button>
     <div class="step-pill">1 de 3</div>
   </div>
   <div class="dot-nav"><div class="d on"></div><div class="d"></div><div class="d"></div></div>
 
-  <!-- HERO GRID CON REPRODUCTOR DE TIKTOK CHATGPT -->
+  <!-- HERO GRID CON REPRODUCTOR OFICIAL DE TIKTOK CHATGPT -->
   <div class="hero-grid">
     <div class="hero-text-col">
       <h1 class="hero">ChatGPT Plus &<br><em>GPT-4o sin límites.</em></h1>
-      <p class="hero-sub">🧠 <strong>Accede al poder máximo de OpenAI con GPT-4o</strong>, creación de imágenes en HD con DALL·E 3, análisis inteligente de archivos/código y GPTs personalizados. Respuestas ultrarrápidas en tu propia cuenta con garantía JNxKeys.</p>
+      <p class="hero-sub">🧠 <strong>Accede a los modelos avanzados de OpenAI en tu propia cuenta</strong>: generación de imágenes HD, análisis de PDFs/Excel/código, modo de voz y GPTs personalizados con entrega inmediata por WhatsApp.</p>
     </div>
 
     <div class="hero-tiktok-col">
@@ -449,90 +651,108 @@ h1.hero em { font-style: italic; color: var(--gpt); }
             <svg width="18" height="18" viewBox="0 0 24 24"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 11-2.89-2.89c.28 0 .54.04.79.1v-3.5a6.37 6.37 0 105.55 6.29V9a8.16 8.16 0 005.15 1.83V7.37a4.85 4.85 0 01-1.38-.68z"/></svg>
             @jnxkeys
           </div>
-          <span class="tiktok-badge-pill">TikTok Demo</span>
+          <span class="tiktok-badge-pill">TikTok Oficial</span>
         </div>
 
-        <div class="tiktok-player-box">
-          <div class="tiktok-play-icon">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
-          </div>
-          <div class="tiktok-video-title">ChatGPT Plus & GPT-4o en TikTok</div>
-          <div class="tiktok-video-sub">Video oficial @jnxkeys · Ver tutorial</div>
-          <a class="tiktok-main-play-btn" href="https://www.tiktok.com/@jnxkeys" target="_blank">
-            ▶ Ver Canal en TikTok
-          </a>
-        </div>
+        <iframe
+          class="tiktok-embed-frame"
+          src="https://www.tiktok.com/embed/@jnxkeys"
+          title="TikTok oficial @jnxkeys — ChatGPT Plus"
+          allow="autoplay; encrypted-media;"
+          loading="lazy"></iframe>
 
         <a class="tiktok-channel-link" href="https://www.tiktok.com/@jnxkeys" target="_blank">
-          Ver canal @jnxkeys en TikTok ↗
+          Ver más videos en @jnxkeys ↗
         </a>
       </div>
     </div>
   </div>
 
-  <div class="grid-click-hint" style="max-width: 580px; margin: 0 auto 20px;">💬 <span>Haz clic en el plan para solicitar tu suscripción al instante por WhatsApp</span></div>
+  <div class="grid-click-hint" style="max-width: 580px; margin: 0 auto 16px;">💬 <span>Haz clic en el plan para solicitar tu suscripción al instante por WhatsApp</span></div>
 
-  <!-- TARJETA DEL PRODUCTO CHATGPT PLUS -->
-  <div class="prod-cards" style="margin-bottom: 28px;">
-    <div class="prod-card" id="chatgpt-plus" style="max-width: 580px; margin: 0 auto;" onclick="window.open('https://wa.me/51925244643?text=Deseo%20información%20de%20ChatGPT%20Plus', '_blank'); gtag('event','whatsapp_click',{product:'ChatGPT Plus',item:'ChatGPT Plus',location:'product_card'})">
-      <div class="card-top">
-        <div class="card-head">
-          <div style="display:flex; align-items:center; gap:8px;">
-            <div class="card-name" style="font-size: 22px; font-weight: 800;">ChatGPT Plus</div>
-            <div class="best-tag">🤖 GPT-4o</div>
+  <!-- TARJETA SAAS CHATGPT PLUS -->
+  <div class="gpt-card-wrap">
+    <div class="prod-card" id="chatgpt-plus" onclick="window.open('https://wa.me/51925244643?text=Deseo%20información%20de%20ChatGPT%20Plus', '_blank'); gtag('event','whatsapp_click',{product:'ChatGPT Plus',item:'ChatGPT Plus',location:'product_card'})">
+      <div>
+        <div class="gpt-popular-ribbon">🤖 Activación en tu propia cuenta OpenAI</div>
+        <div class="gpt-head-row">
+          <div>
+            <div class="gpt-title card-name">ChatGPT Plus</div>
+            <div class="gpt-sub">Suscripción mensual · Modelos avanzados e IA</div>
+          </div>
+          <div class="gpt-anchor">
+            <span class="gpt-anchor-lbl">Plan</span>
+            <span class="gpt-anchor-val">Mensual</span>
           </div>
         </div>
-        <p class="card-desc" style="font-size: 14.5px; color: var(--muted); margin-bottom: 14px;">Suscripción en tu propia cuenta de OpenAI. Ideal para trabajo, estudio y creación de contenido con IA sin límites de uso básicos.</p>
-        <div class="feat-wrap">
-          <span class="feat hi">🤖 GPT-4o y modelos avanzados</span>
-          <span class="feat hi">🎨 Generación de imágenes DALL·E 3</span>
-          <span class="feat">📎 Analiza archivos y documentos</span>
-          <span class="feat">⚡ Respuestas prioritarias en horas pico</span>
-          <span class="feat">🔑 Activación en tu cuenta propia</span>
+        <div class="gpt-price-box">
+          <div><span class="gpt-save-pill">Garantía todo el mes · Acceso privado</span></div>
+          <div class="gpt-price-main"><span class="gpt-price-big price-big">S/50</span><span class="gpt-price-period">/ 1 mes</span></div>
         </div>
+        <ul class="gpt-checklist">
+          <li><span class="chk">✓</span><span><strong>Modelos avanzados de OpenAI</strong> con respuestas rápidas en horas pico</span></li>
+          <li><span class="chk">✓</span><span><strong>Generación de imágenes HD</strong> directo desde el chat</span></li>
+          <li><span class="chk">✓</span><span><strong>Análisis de PDFs, Excel, Word y código</strong> con gráficos al instante</span></li>
+          <li><span class="chk">✓</span><span><strong>Modo de voz avanzado, búsqueda web y GPTs</strong> personalizados</span></li>
+        </ul>
+        <div class="gpt-note-muted">🔑 Activación en tu propia cuenta: tus conversaciones y archivos quedan privados</div>
       </div>
-      <div class="price-row" style="display:flex; justify-content:space-between; align-items:center; padding:16px 22px; background:var(--bg); border-top:1px solid var(--border); border-radius: 0 0 16px 16px;">
-        <div><div class="price-big" style="font-size:30px; font-family:'DM Serif Display',serif; color:var(--dark);"><sup>S/</sup>50</div></div>
-        <div style="display:flex; align-items:center; gap:8px;">
-          <button class="card-share-btn" type="button" aria-label="Compartir producto" onclick="event.stopPropagation(); shareProduct('ChatGPT Plus', 'S/50', 'chatgpt-plus')"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81 1.66 0 3-1.34 3-3s-1.34-3-3-3-3 1.34-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9c-1.66 0-3 1.34-3 3s1.34 3 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.16c-.05.21-.08.43-.08.65 0 1.61 1.31 2.92 2.92 2.92 1.61 0 2.92-1.31 2.92-2.92s-1.31-2.92-2.92-2.92z"/></svg></button>
-          <div class="card-select-pill">
-            📅 Mensual · Elegir plan ↗
-          </div>
-        </div>
+      <div class="gpt-cta-row">
+        <button class="card-share-btn" type="button" aria-label="Compartir producto" onclick="event.stopPropagation(); shareProduct('ChatGPT Plus', 'S/50', 'chatgpt-plus')"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81 1.66 0 3-1.34 3-3s-1.34-3-3-3-3 1.34-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9c-1.66 0-3 1.34-3 3s1.34 3 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.16c-.05.21-.08.43-.08.65 0 1.61 1.31 2.92 2.92 2.92 1.61 0 2.92-1.31 2.92-2.92s-1.31-2.92-2.92-2.92z"/></svg></button>
+        <div class="gpt-cta-btn">Pedir ChatGPT Plus ↗</div>
       </div>
     </div>
   </div>
 
-  <!-- SECCIÓN DE CARACTERÍSTICAS -->
-  <div class="feat-section">
-    <div class="feat-title">¿Qué incluye ChatGPT Plus?</div>
-    <div class="feat-list">
-      <div class="feat-item">
-        <span class="feat-icon">🧠</span>
-        <div><div class="feat-name">Modelos más avanzados (GPT-4o)</div><div class="feat-desc">Acceso a GPT-4o y los modelos de IA más potentes de OpenAI.</div></div>
-      </div>
-      <div class="feat-item">
-        <span class="feat-icon">🎨</span>
-        <div><div class="feat-name">Generación de imágenes (DALL·E 3)</div><div class="feat-desc">Crea imágenes realistas o ilustradas en HD directo en el chat.</div></div>
-      </div>
-      <div class="feat-item">
-        <span class="feat-icon">📊</span>
-        <div><div class="feat-name">Análisis de datos y archivos</div><div class="feat-desc">Sube PDFs, Excel, Word o código y obtén gráficos y resúmenes al instante.</div></div>
-      </div>
-      <div class="feat-item">
-        <span class="feat-icon">🌐</span>
-        <div><div class="feat-name">Búsqueda en tiempo real</div><div class="feat-desc">Respuestas actualizadas con información de internet y fuentes citadas.</div></div>
-      </div>
-      <div class="feat-item">
-        <span class="feat-icon">🎙️</span>
-        <div><div class="feat-name">Modo de voz avanzado</div><div class="feat-desc">Conversa por voz con ChatGPT de forma fluida y natural.</div></div>
-      </div>
-      <div class="feat-item">
-        <span class="feat-icon">🧩</span>
-        <div><div class="feat-name">GPTs personalizados</div><div class="feat-desc">Usa y crea asistentes especializados para tus tareas de estudio o trabajo.</div></div>
-      </div>
+  <a href="/opiniones/" class="reviews-footer-badge">⭐ Clientes satisfechos en todo Perú (+50 usuarios activos · +2 años) · Ver opiniones ↗</a>
+
+  <!-- COMPARATIVA CHATGPT GRATIS VS CHATGPT PLUS -->
+  <section class="gpt-compare-card" aria-label="Comparativa ChatGPT Gratis vs ChatGPT Plus">
+    <div class="gpt-compare-head">
+      <h2>📊 ¿Qué desbloqueas con ChatGPT Plus?</h2>
+      <p>Diferencias reales frente a la cuenta gratuita de OpenAI.</p>
     </div>
-  </div>
+
+    <div class="gpt-compare-scroll">
+      <table class="gpt-compare-table">
+        <thead>
+          <tr>
+            <th>Función</th>
+            <th>
+              ChatGPT Gratis
+              <span class="cmp-sub-price">S/ 0</span>
+            </th>
+            <th class="col-plus">
+              ChatGPT Plus 🤖
+              <span class="cmp-sub-price">S/ 50 / mes</span>
+            </th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Capacidad y velocidad</td>
+            <td>Límites estrictos de mensajes en modelos avanzados</td>
+            <td class="col-plus"><span class="cmp-yes">✓ Límites ampliados y acceso prioritario</span></td>
+          </tr>
+          <tr>
+            <td>Análisis de archivos y datos</td>
+            <td>Pocos archivos al día</td>
+            <td class="col-plus"><span class="cmp-yes">✓ PDFs, Excel, Word y código con gráficos</span></td>
+          </tr>
+          <tr>
+            <td>Generación de imágenes</td>
+            <td>Muy limitada por día</td>
+            <td class="col-plus"><span class="cmp-yes">✓ Creación de imágenes HD en el chat</span></td>
+          </tr>
+          <tr>
+            <td>Voz y GPTs personalizados</td>
+            <td>Uso básico / solo lectura</td>
+            <td class="col-plus"><span class="cmp-yes">✓ Modo voz avanzado + creación de GPTs</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
 
   <div class="combo-note">
     <span>🎁</span>
@@ -850,6 +1070,18 @@ if (location.hash) {
   const target = document.getElementById(location.hash.slice(1));
   if (target) target.scrollIntoView();
 }
+
+(function initGptTrustCarousel() {
+  const track = document.getElementById('gptTrustTrack');
+  if (!track || window.innerWidth >= 768) return;
+  let idx = 0;
+  setInterval(() => {
+    const cards = track.querySelectorAll('.trust-chip-card');
+    if (!cards.length) return;
+    idx = (idx + 1) % cards.length;
+    track.scrollTo({ left: cards[idx].offsetLeft - track.offsetLeft, behavior: 'smooth' });
+  }, 2400);
+})();
 </script>
 
 <script src="/assets/js/ad-loader.js"></script>
