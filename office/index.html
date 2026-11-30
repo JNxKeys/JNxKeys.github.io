@@ -994,6 +994,78 @@ h1.hero em { font-style: italic; color: var(--ms-blue); }
       text-decoration: none; transition: transform .15s ease;
     }
     .reviews-footer-badge:hover { transform: translateY(-2px); }
+    /* TARJETAS SAAS MICROSOFT OFFICE */
+    .top-cards-grid, .bottom-cards-grid {
+      display: grid !important;
+      grid-template-columns: 1fr !important;
+      gap: 20px !important;
+      margin-bottom: 28px !important;
+    }
+    @media (min-width: 768px) {
+      .top-cards-grid, .bottom-cards-grid {
+        grid-template-columns: repeat(2, 1fr) !important;
+        gap: 24px !important;
+      }
+    }
+    .prod-card {
+      background: #FFFFFF !important;
+      border: 2px solid #FED7AA !important;
+      border-radius: 20px !important;
+      padding: 22px 20px !important;
+      display: flex !important;
+      flex-direction: column !important;
+      justify-content: space-between !important;
+      box-shadow: 0 10px 26px -8px rgba(216, 59, 1, 0.12) !important;
+      cursor: pointer;
+      position: relative;
+      overflow: hidden;
+      transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease !important;
+    }
+    .prod-card:hover {
+      transform: translateY(-4px) !important;
+      border-color: #D83B01 !important;
+      box-shadow: 0 18px 36px -8px rgba(216, 59, 1, 0.22) !important;
+    }
+    .prod-card.featured-pack {
+      border: 2.5px solid #2563EB !important;
+      padding-top: 0 !important;
+      box-shadow: 0 18px 40px -10px rgba(37, 99, 235, 0.22) !important;
+    }
+    .office-popular-ribbon {
+      background: linear-gradient(90deg, #2563EB, #0284C7);
+      color: #FFFFFF; font-family: 'Outfit', sans-serif; font-size: 11px;
+      font-weight: 900; text-transform: uppercase; letter-spacing: 0.06em;
+      text-align: center; padding: 8px 12px; margin: 0 -20px 16px;
+    }
+    .office-head-row { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; margin-bottom: 10px; }
+    .office-title { font-family: 'Outfit', sans-serif; font-weight: 900; font-size: 19px; color: #0F172A; line-height: 1.2; }
+    .office-sub { font-size: 12px; color: #64748B; font-weight: 500; margin-top: 3px; }
+    .office-anchor { background: #FFF7ED; border: 1px solid #FED7AA; border-radius: 8px; padding: 4px 8px; text-align: right; flex-shrink: 0; }
+    .office-anchor.blue { background: #EFF6FF; border-color: #BFDBFE; }
+    .office-anchor-lbl { font-size: 8.5px; font-weight: 800; color: #9A3412; text-transform: uppercase; display: block; }
+    .office-anchor.blue .office-anchor-lbl { color: #1E40AF; }
+    .office-anchor-val { font-size: 11px; font-weight: 900; color: #D83B01; }
+    .office-anchor.blue .office-anchor-val { color: #2563EB; }
+    .office-price-box { margin: 6px 0 16px; padding-bottom: 14px; border-bottom: 1px solid #F1F5F9; }
+    .office-price-main { display: flex; align-items: baseline; gap: 5px; margin-top: 2px; }
+    .office-price-big { font-family: 'Outfit', sans-serif; font-weight: 900; font-size: 36px; color: #0F172A; line-height: 1; }
+    .office-price-period { font-size: 13px; font-weight: 600; color: #64748B; }
+    .office-checklist { list-style: none; padding: 0; margin: 0 0 16px; display: flex; flex-direction: column; gap: 9px; }
+    .office-checklist li { display: flex; align-items: flex-start; gap: 8px; font-size: 13px; line-height: 1.4; color: #334155; font-weight: 500; }
+    .office-checklist li .chk {
+      display: inline-flex; align-items: center; justify-content: center; width: 18px; height: 18px;
+      border-radius: 50%; background: #FFEDD5; color: #D83B01; font-size: 11px; font-weight: 900; flex-shrink: 0; margin-top: 1px;
+    }
+    .featured-pack .office-checklist li .chk { background: #DBEAFE; color: #2563EB; }
+    .office-note-muted { font-size: 11.5px; color: #9A3412; background: #FFF7ED; padding: 6px 10px; border-radius: 8px; margin-bottom: 14px; font-weight: 600; }
+    .office-cta-row { display: flex; align-items: center; gap: 8px; margin-top: auto; }
+    .office-cta-btn {
+      flex: 1; display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+      background: #0F172A; color: #FFFFFF; font-weight: 800; font-size: 13.5px;
+      padding: 12px 16px; border-radius: 100px; transition: all .2s ease;
+    }
+    .prod-card:hover .office-cta-btn { background: #D83B01; }
+    .prod-card.featured-pack:hover .office-cta-btn { background: #2563EB; }
 </style>
 </head>
 <body>
@@ -1124,72 +1196,66 @@ h1.hero em { font-style: italic; color: var(--ms-blue); }
   <div class="top-cards-grid">
 
     <!-- MICROSOFT 365 -->
-    <div class="prod-card featured" id="office-365" onclick="window.open('https://wa.me/51925244643?text=Deseo%20información%20de%20Microsoft%20365', '_blank'); gtag('event','whatsapp_click',{product:'Office',item:'Microsoft 365',location:'product_card'})">
-      <div class="card-header">
-        <div class="card-type-row">
-          <span class="type-badge sub">🔄 Suscripción anual</span>
-          <span class="best-tag">⭐ Más completo</span>
-        </div>
-        <div class="card-name">Microsoft 365</div>
-        <div class="card-sub-label">Personal · 1 usuario · Hasta 5 equipos simultáneos</div>
-        <div class="feat-grid">
-          <div class="feat-item"><span class="feat-icon">📝</span>Word</div>
-          <div class="feat-item"><span class="feat-icon">📊</span>Excel</div>
-          <div class="feat-item"><span class="feat-icon">📽️</span>PowerPoint</div>
-          <div class="feat-item"><span class="feat-icon">📧</span>Outlook</div>
-          <div class="feat-item"><span class="feat-icon">📓</span>OneNote</div>
-          <div class="feat-item"><span class="feat-icon">🗂️</span>Publisher &amp; Access</div>
-          <div class="feat-item highlight"><span class="feat-icon">☁️</span>1TB de almacenamiento en OneDrive</div>
-          <div class="feat-item full"><span class="feat-icon">💻</span>Windows 10/11 · macOS · Android · iOS — todos al mismo tiempo</div>
-          <div class="feat-item full"><span class="feat-icon">🌐</span>Versión escritorio + versión web (úsalo desde cualquier navegador)</div>
-          <div class="feat-item full"><span class="feat-icon">🔑</span>Cuenta personal privada. Solo ingresas con tu correo para activar.</div>
-          <div class="feat-item full"><span class="feat-icon">🔄</span>Actualizaciones constantes automáticas</div>
-        </div>
-        <div class="warn-note">⚠️ No incluye Copilot AI</div>
-      </div>
-      <div class="price-row">
-        <div>
-          <div style="margin-bottom:2px;"><span class="office-price-old">S/ 239</span><span class="office-save-pill">-58%</span></div>
-          <div class="price-num"><sup>S/</sup>100</div>
-        </div>
-        <div style="display:flex; align-items:center; gap:8px;">
-          <button class="card-share-btn" type="button" aria-label="Compartir producto" onclick="event.stopPropagation(); shareProduct('Microsoft 365', 'S/100', 'office-365')"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81 1.66 0 3-1.34 3-3s-1.34-3-3-3-3 1.34-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9c-1.66 0-3 1.34-3 3s1.34 3 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.16c-.05.21-.08.43-.08.65 0 1.61 1.31 2.92 2.92 2.92 1.61 0 2.92-1.31 2.92-2.92s-1.31-2.92-2.92-2.92z"/></svg></button>
-          <div class="card-select-pill">
-            📅 1 año · Elegir plan ↗
+    <div class="prod-card" id="office-365" onclick="window.open('https://wa.me/51925244643?text=Hola,%20me%20interesa%20Microsoft%20365%20Anual', '_blank'); gtag('event','whatsapp_click',{product:'Office',item:'Microsoft 365',location:'product_card'})">
+      <div>
+        <div class="office-head-row">
+          <div>
+            <div class="office-title">Microsoft 365</div>
+            <div class="office-sub">Suscripción anual · Hasta 5 equipos</div>
+          </div>
+          <div class="office-anchor">
+            <span class="office-anchor-lbl">Ahorro</span>
+            <span class="office-anchor-val">-58%</span>
           </div>
         </div>
+        <div class="office-price-box">
+          <div><span class="office-price-old">S/ 239</span><span class="office-save-pill">Ahorras S/ 139</span></div>
+          <div class="office-price-main"><span class="office-price-big">S/100</span><span class="office-price-period">/ 1 año</span></div>
+        </div>
+        <ul class="office-checklist">
+          <li><span class="chk">✓</span><span>Envío directo por WhatsApp o correo (acceso privado con tu correo)</span></li>
+          <li><span class="chk">✓</span><span>Word, Excel, PowerPoint, Outlook, OneNote + <strong>1 TB OneDrive</strong></span></li>
+          <li><span class="chk">✓</span><span>Windows, macOS, Android e iOS hasta en 5 dispositivos</span></li>
+          <li><span class="chk">✓</span><span><strong>Garantía total durante todo el año</strong></span></li>
+        </ul>
+        <div class="office-note-muted">⚠️ No incluye Copilot AI</div>
+      </div>
+      <div class="office-cta-row">
+        <button class="card-share-btn" type="button" aria-label="Compartir producto" onclick="event.stopPropagation(); shareProduct('Microsoft 365', 'S/100', 'office-365')"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81 1.66 0 3-1.34 3-3s-1.34-3-3-3-3 1.34-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9c-1.66 0-3 1.34-3 3s1.34 3 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.16c-.05.21-.08.43-.08.65 0 1.61 1.31 2.92 2.92 2.92 1.61 0 2.92-1.31 2.92-2.92s-1.31-2.92-2.92-2.92z"/></svg></button>
+        <div class="office-cta-btn">Elegir plan ↗</div>
       </div>
     </div>
 
-    <!-- COMBO ESPECIAL: MICROSOFT 365 + GOOGLE AI PLUS 2TB + CANVA -->
-    <div class="prod-card featured" id="combo-office-google-canva" style="border-color: #2563EB; background: linear-gradient(160deg, #FFFFFF 0%, #EFF6FF 100%);" onclick="window.open('https://wa.me/51925244643?text=Deseo%20información%20del%20Pack%20Microsoft%20365%20%2B%20Google%20AI%20Plus%202TB%20con%20Canva%20Pro%20gratis', '_blank'); gtag('event','whatsapp_click',{product:'Office',item:'Microsoft 365 + Google AI Plus 2TB + Canva',location:'product_card'})">
-      <div class="card-header">
-        <div class="card-type-row">
-          <span class="type-badge sub" style="background: #2563EB; color: #FFFFFF;">🎁 Mega Pack Oferta</span>
-          <span class="best-tag" style="background: #D97706; color: #FFFFFF;">✨ Canva Pro GRATIS</span>
-        </div>
-        <div class="card-name" style="color: #0F172A; font-size: 17px;">Microsoft 365 + Google AI Plus 2TB + Canva</div>
-        <div class="card-sub-label">Pack Nube + Ofimática + IA + Diseño · Suscripción Anual</div>
-        <div class="feat-grid">
-          <div class="feat-item highlight full" style="background: #EFF6FF; border: 1px solid #BFDBFE; border-radius: 8px; padding: 6px 10px; color: #1E40AF;"><span class="feat-icon">💼</span><strong>Microsoft 365 Anual</strong> (Word, Excel, PPT + 1TB OneDrive)</div>
-          <div class="feat-item highlight full" style="background: #ECFDF5; border: 1px solid #A7F3D0; border-radius: 8px; padding: 6px 10px; color: #065F46;"><span class="feat-icon">☁️</span><strong>Google AI Plus 2TB Anual</strong> (Drive, Fotos + Gemini Advanced IA)</div>
-          <div class="feat-item highlight full" style="background: #FFFBEB; border: 1px solid #FDE68A; border-radius: 8px; padding: 6px 10px; color: #92400E; font-weight:800;"><span class="feat-icon">🎁</span><strong>¡GRATIS! Canva Pro 1 Año</strong> (Magic Studio + Fondo en 1 clic)</div>
-        </div>
-        <div class="combo-hero-img-box" style="margin-top: 14px; border-radius: 12px; overflow: hidden; border: 1.5px solid #BFDBFE; box-shadow: 0 6px 20px rgba(37,99,235,0.15);">
-          <img src="/assets/img/combo_365_google_canva.jpg" alt="Mega Combo Microsoft 365 + Google AI + Canva Pro - 1 Año de Suscripción Completa" style="width: 100%; height: auto; display: block; object-fit: cover;">
-        </div>
-      </div>
-      <div class="price-row">
-        <div style="display:flex; align-items:baseline; gap:8px;">
-          <span style="font-size:13px; color:var(--muted); text-decoration:line-through;">S/285</span>
-          <div class="price-num"><sup>S/</sup>220</div>
-        </div>
-        <div style="display:flex; align-items:center; gap:8px;">
-          <button class="card-share-btn" type="button" aria-label="Compartir producto" onclick="event.stopPropagation(); shareProduct('Microsoft 365 + Google AI Plus 2TB + Canva', 'S/220', 'combo-office-google-canva')"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81 1.66 0 3-1.34 3-3s-1.34-3-3-3-3 1.34-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9c-1.66 0-3 1.34-3 3s1.34 3 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.16c-.05.21-.08.43-.08.65 0 1.61 1.31 2.92 2.92 2.92 1.61 0 2.92-1.31 2.92-2.92s-1.31-2.92-2.92-2.92z"/></svg></button>
-          <div class="card-select-pill" style="background:#2563EB; color:#FFF; border-color:#2563EB;">
-            🎁 Elegir Pack ↗
+    <!-- MEGA PACK MICROSOFT 365 + GOOGLE AI 2TB + CANVA -->
+    <div class="prod-card featured-pack" id="combo-office-google-canva" onclick="window.open('https://wa.me/51925244643?text=Hola,%20me%20interesa%20el%20Pack%20Microsoft%20365%20%2B%20Google%20AI%20Plus%202TB%20con%20Canva%20Pro%20gratis', '_blank'); gtag('event','whatsapp_click',{product:'Office',item:'Microsoft 365 + Google AI Plus 2TB + Canva',location:'product_card'})">
+      <div>
+        <div class="office-popular-ribbon">🎁 Mega Pack Oferta · Canva Pro GRATIS ✨</div>
+        <div class="office-head-row">
+          <div>
+            <div class="office-title">M365 + Google AI 2TB + Canva</div>
+            <div class="office-sub">Ofimática + IA + Diseño · 1 Año</div>
+          </div>
+          <div class="office-anchor blue">
+            <span class="office-anchor-lbl">Ahorro</span>
+            <span class="office-anchor-val">-23%</span>
           </div>
         </div>
+        <div class="office-price-box">
+          <div><span class="office-price-old">S/ 285</span><span class="office-save-pill" style="background:#DBEAFE; color:#1E40AF;">Ahorras S/ 65</span></div>
+          <div class="office-price-main"><span class="office-price-big">S/220</span><span class="office-price-period">/ 1 año</span></div>
+        </div>
+        <ul class="office-checklist">
+          <li><span class="chk">✓</span><span><strong>Microsoft 365 Anual</strong> (Office completo + 1 TB OneDrive)</span></li>
+          <li><span class="chk">✓</span><span><strong>Google AI Plus 2TB Anual</strong> (400 GB + Meet 24h + Gemini IA)</span></li>
+          <li><span class="chk">✓</span><span><strong>¡GRATIS! Canva Pro 1 Año</strong> (Magic Studio + quitar fondos)</span></li>
+        </ul>
+        <div class="combo-hero-img-box" style="margin-bottom: 14px; border-radius: 12px; overflow: hidden; border: 1px solid #BFDBFE;">
+          <img src="/assets/img/combo_365_google_canva.jpg" alt="Mega Combo Microsoft 365 + Google AI + Canva Pro" style="width: 100%; height: auto; display: block; object-fit: cover;">
+        </div>
+      </div>
+      <div class="office-cta-row">
+        <button class="card-share-btn" type="button" aria-label="Compartir producto" onclick="event.stopPropagation(); shareProduct('Microsoft 365 + Google AI Plus 2TB + Canva', 'S/220', 'combo-office-google-canva')"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81 1.66 0 3-1.34 3-3s-1.34-3-3-3-3 1.34-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9c-1.66 0-3 1.34-3 3s1.34 3 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.16c-.05.21-.08.43-.08.65 0 1.61 1.31 2.92 2.92 2.92 1.61 0 2.92-1.31 2.92-2.92s-1.31-2.92-2.92-2.92z"/></svg></button>
+        <div class="office-cta-btn">Elegir Pack ↗</div>
       </div>
     </div>
 
@@ -1200,71 +1266,64 @@ h1.hero em { font-style: italic; color: var(--ms-blue); }
   <div class="bottom-cards-grid">
 
     <!-- OFFICE 2019 -->
-    <div class="prod-card" id="office-2019" onclick="window.open('https://wa.me/51925244643?text=Deseo%20información%20de%20Office%202019%20Pro%20Plus', '_blank'); gtag('event','whatsapp_click',{product:'Office',item:'Office 2019 Pro Plus',location:'product_card'})">
-      <div class="card-header">
-        <div class="card-type-row">
-          <span class="type-badge perm">♾️ Licencia permanente</span>
-        </div>
-        <div class="card-name">Office 2019 Pro Plus</div>
-        <div class="card-sub-label">1 solo equipo · Windows 10/11</div>
-        <div class="feat-grid">
-          <div class="feat-item"><span class="feat-icon">📝</span>Word</div>
-          <div class="feat-item"><span class="feat-icon">📊</span>Excel</div>
-          <div class="feat-item"><span class="feat-icon">📽️</span>PowerPoint</div>
-          <div class="feat-item"><span class="feat-icon">📧</span>Outlook</div>
-          <div class="feat-item"><span class="feat-icon">🗂️</span>Publisher</div>
-          <div class="feat-item"><span class="feat-icon">🗃️</span>Access</div>
-          <div class="feat-item highlight full"><span class="feat-icon">♾️</span>Permanente en tu equipo hasta que lo formatees</div>
-          <div class="feat-item full"><span class="feat-icon">🔄</span>Actualizaciones de seguridad de Microsoft incluidas</div>
-        </div>
-        <div class="warn-note">⚠️ No incluye Project ni Visio · Solo escritorio</div>
-      </div>
-      <div class="price-row">
-        <div>
-          <div style="margin-bottom:2px;"><span class="office-price-old">S/ 450</span><span class="office-save-pill">-89%</span></div>
-          <div class="price-num"><sup>S/</sup>50</div>
-        </div>
-        <div style="display:flex; align-items:center; gap:8px;">
-          <button class="card-share-btn" type="button" aria-label="Compartir producto" onclick="event.stopPropagation(); shareProduct('Office 2019 Pro Plus', 'S/50', 'office-2019')"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81 1.66 0 3-1.34 3-3s-1.34-3-3-3-3 1.34-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9c-1.66 0-3 1.34-3 3s1.34 3 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.16c-.05.21-.08.43-.08.65 0 1.61 1.31 2.92 2.92 2.92 1.61 0 2.92-1.31 2.92-2.92s-1.31-2.92-2.92-2.92z"/></svg></button>
-          <div class="card-select-pill">
-            ♾️ Pago único · Elegir ↗
+    <div class="prod-card" id="office-2019" onclick="window.open('https://wa.me/51925244643?text=Hola,%20me%20interesa%20Office%202019%20Pro%20Plus', '_blank'); gtag('event','whatsapp_click',{product:'Office',item:'Office 2019 Pro Plus',location:'product_card'})">
+      <div>
+        <div class="office-head-row">
+          <div>
+            <div class="office-title">Office 2019 Pro Plus</div>
+            <div class="office-sub">Licencia permanente · 1 PC Windows 10/11</div>
+          </div>
+          <div class="office-anchor">
+            <span class="office-anchor-lbl">Ahorro</span>
+            <span class="office-anchor-val">-89%</span>
           </div>
         </div>
+        <div class="office-price-box">
+          <div><span class="office-price-old">S/ 450</span><span class="office-save-pill">Ahorras S/ 400</span></div>
+          <div class="office-price-main"><span class="office-price-big">S/50</span><span class="office-price-period">pago único</span></div>
+        </div>
+        <ul class="office-checklist">
+          <li><span class="chk">✓</span><span>Envío directo de Key por WhatsApp o correo</span></li>
+          <li><span class="chk">✓</span><span>Word, Excel, PowerPoint, Outlook, Publisher y Access</span></li>
+          <li><span class="chk">✓</span><span>Permanente en tu equipo (1 solo pago de por vida)</span></li>
+          <li><span class="chk">✓</span><span>Actualizaciones de seguridad Microsoft incluidas</span></li>
+        </ul>
+        <div class="office-note-muted">⚠️ No incluye Project ni Visio · Solo escritorio</div>
+      </div>
+      <div class="office-cta-row">
+        <button class="card-share-btn" type="button" aria-label="Compartir producto" onclick="event.stopPropagation(); shareProduct('Office 2019 Pro Plus', 'S/50', 'office-2019')"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81 1.66 0 3-1.34 3-3s-1.34-3-3-3-3 1.34-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9c-1.66 0-3 1.34-3 3s1.34 3 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.16c-.05.21-.08.43-.08.65 0 1.61 1.31 2.92 2.92 2.92 1.61 0 2.92-1.31 2.92-2.92s-1.31-2.92-2.92-2.92z"/></svg></button>
+        <div class="office-cta-btn">Elegir plan ↗</div>
       </div>
     </div>
 
     <!-- OFFICE 2021 -->
-    <div class="prod-card" id="office-2021" onclick="window.open('https://wa.me/51925244643?text=Deseo%20información%20de%20Office%202021%20Pro%20Plus', '_blank'); gtag('event','whatsapp_click',{product:'Office',item:'Office 2021 Pro Plus',location:'product_card'})">
-      <div class="card-header">
-        <div class="card-type-row">
-          <span class="type-badge perm2">♾️ Licencia permanente</span>
-        </div>
-        <div class="card-name">Office 2021 Pro Plus</div>
-        <div class="card-sub-label">1 solo equipo · Windows 10/11</div>
-        <div class="feat-grid">
-          <div class="feat-item"><span class="feat-icon">📝</span>Word</div>
-          <div class="feat-item"><span class="feat-icon">📊</span>Excel</div>
-          <div class="feat-item"><span class="feat-icon">📽️</span>PowerPoint</div>
-          <div class="feat-item"><span class="feat-icon">📧</span>Outlook</div>
-          <div class="feat-item"><span class="feat-icon">🗂️</span>Publisher</div>
-          <div class="feat-item"><span class="feat-icon">🗃️</span>Access</div>
-          <div class="feat-item highlight full"><span class="feat-icon">♾️</span>Permanente en tu equipo hasta que lo formatees</div>
-          <div class="feat-item full"><span class="feat-icon">✨</span>Versión más nueva que 2019 · Interfaz mejorada</div>
-          <div class="feat-item full"><span class="feat-icon">🔄</span>Actualizaciones de seguridad de Microsoft incluidas</div>
-        </div>
-        <div class="warn-note">⚠️ No incluye Project ni Visio · Solo escritorio</div>
-      </div>
-      <div class="price-row">
-        <div>
-          <div style="margin-bottom:2px;"><span class="office-price-old">S/ 699</span><span class="office-save-pill">-90%</span></div>
-          <div class="price-num"><sup>S/</sup>70</div>
-        </div>
-        <div style="display:flex; align-items:center; gap:8px;">
-          <button class="card-share-btn" type="button" aria-label="Compartir producto" onclick="event.stopPropagation(); shareProduct('Office 2021 Pro Plus', 'S/70', 'office-2021')"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81 1.66 0 3-1.34 3-3s-1.34-3-3-3-3 1.34-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9c-1.66 0-3 1.34-3 3s1.34 3 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.16c-.05.21-.08.43-.08.65 0 1.61 1.31 2.92 2.92 2.92 1.61 0 2.92-1.31 2.92-2.92s-1.31-2.92-2.92-2.92z"/></svg></button>
-          <div class="card-select-pill">
-            ♾️ Pago único · Elegir ↗
+    <div class="prod-card" id="office-2021" onclick="window.open('https://wa.me/51925244643?text=Hola,%20me%20interesa%20Office%202021%20Pro%20Plus', '_blank'); gtag('event','whatsapp_click',{product:'Office',item:'Office 2021 Pro Plus',location:'product_card'})">
+      <div>
+        <div class="office-head-row">
+          <div>
+            <div class="office-title">Office 2021 Pro Plus</div>
+            <div class="office-sub">Licencia permanente · 1 PC Windows 10/11</div>
+          </div>
+          <div class="office-anchor">
+            <span class="office-anchor-lbl">Ahorro</span>
+            <span class="office-anchor-val">-90%</span>
           </div>
         </div>
+        <div class="office-price-box">
+          <div><span class="office-price-old">S/ 699</span><span class="office-save-pill">Ahorras S/ 629</span></div>
+          <div class="office-price-main"><span class="office-price-big">S/70</span><span class="office-price-period">pago único</span></div>
+        </div>
+        <ul class="office-checklist">
+          <li><span class="chk">✓</span><span>Envío directo de Key por WhatsApp o correo</span></li>
+          <li><span class="chk">✓</span><span>Suite 2021 completa con interfaz moderna</span></li>
+          <li><span class="chk">✓</span><span>Permanente en tu equipo (1 solo pago de por vida)</span></li>
+          <li><span class="chk">✓</span><span>Actualizaciones de seguridad Microsoft incluidas</span></li>
+        </ul>
+        <div class="office-note-muted">⚠️ No incluye Project ni Visio · Solo escritorio</div>
+      </div>
+      <div class="office-cta-row">
+        <button class="card-share-btn" type="button" aria-label="Compartir producto" onclick="event.stopPropagation(); shareProduct('Office 2021 Pro Plus', 'S/70', 'office-2021')"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81 1.66 0 3-1.34 3-3s-1.34-3-3-3-3 1.34-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9c-1.66 0-3 1.34-3 3s1.34 3 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.16c-.05.21-.08.43-.08.65 0 1.61 1.31 2.92 2.92 2.92 1.61 0 2.92-1.31 2.92-2.92s-1.31-2.92-2.92-2.92z"/></svg></button>
+        <div class="office-cta-btn">Elegir plan ↗</div>
       </div>
     </div>
 
