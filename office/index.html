@@ -1078,6 +1078,120 @@ h1.hero em { font-style: italic; color: var(--ms-blue); }
         gap: 22px !important;
       }
     }
+    /* COMPARATIVA VISUAL OFFICE */
+    .office-compare-card {
+      background: #FFFFFF;
+      border: 1.5px solid #E2E8F0;
+      border-radius: 20px;
+      padding: 22px 20px;
+      margin: 22px 0;
+      box-shadow: 0 10px 28px -10px rgba(15, 23, 42, 0.08);
+    }
+    .office-compare-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+    .office-compare-head h2 {
+      font-family: 'Outfit', sans-serif;
+      font-size: 19px;
+      font-weight: 900;
+      color: #0F172A;
+      margin: 0;
+    }
+    .office-compare-head p {
+      font-size: 12.5px;
+      color: #64748B;
+      margin: 2px 0 0;
+    }
+    .office-compare-scroll {
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      border: 1px solid #E2E8F0;
+      border-radius: 14px;
+    }
+    .office-compare-table {
+      width: 100%;
+      min-width: 560px;
+      border-collapse: collapse;
+      font-size: 13px;
+      text-align: left;
+    }
+    .office-compare-table th,
+    .office-compare-table td {
+      padding: 12px 14px;
+      border-bottom: 1px solid #F1F5F9;
+      vertical-align: middle;
+    }
+    .office-compare-table thead th {
+      background: #F8FAFC;
+      font-family: 'Outfit', sans-serif;
+      font-weight: 800;
+      color: #0F172A;
+      font-size: 13px;
+    }
+    .office-compare-table thead th.col-365 {
+      background: #FFF7ED;
+      color: #C2410C;
+      border-bottom: 2px solid #D83B01;
+    }
+    .office-compare-table tbody tr:last-child td {
+      border-bottom: none;
+    }
+    .office-compare-table tbody td:first-child {
+      font-weight: 700;
+      color: #334155;
+      width: 26%;
+    }
+    .office-compare-table td.col-365 {
+      background: #FFFBF7;
+    }
+    .cmp-plan-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-weight: 800;
+    }
+    .cmp-sub-price {
+      display: block;
+      font-size: 11.5px;
+      font-weight: 700;
+      color: #64748B;
+      margin-top: 2px;
+    }
+    .col-365 .cmp-sub-price { color: #D83B01; }
+    .cmp-yes { color: #15803D; font-weight: 700; }
+    .cmp-no { color: #94A3B8; font-weight: 600; }
+    .office-compare-tip {
+      margin-top: 14px;
+      background: linear-gradient(135deg, #FFF7ED 0%, #EFF6FF 100%);
+      border: 1px solid #FED7AA;
+      border-radius: 12px;
+      padding: 12px 14px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 12.5px;
+      color: #1E293B;
+      line-height: 1.45;
+    }
+    .office-compare-tip a {
+      background: #D83B01;
+      color: #FFFFFF;
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 12px;
+      padding: 8px 14px;
+      border-radius: 10px;
+      white-space: nowrap;
+      transition: background .15s ease;
+    }
+    .office-compare-tip a:hover { background: #B93201; }
 </style>
 </head>
 <body>
@@ -1318,28 +1432,88 @@ h1.hero em { font-style: italic; color: var(--ms-blue); }
   <a href="/opiniones/" class="reviews-footer-badge">⭐ Clientes satisfechos en todo Perú (+50 usuarios activos · +2 años) · Ver opiniones ↗</a>
 
   <!-- COMPARE -->
-  <div class="compare-note">
-    <div class="cn-title">📊 Comparativa rápida</div>
-    <div class="cn-row">
-      <div class="cn-item">
-        <div class="cn-name">Microsoft 365</div>
-        <div class="cn-price">S/100</div>
-        <div class="cn-type">Anual · 5 equipos</div>
-      </div>
-      <div class="cn-item">
-        <div class="cn-name">Office 2019</div>
-        <div class="cn-price">S/50</div>
-        <div class="cn-type">Permanente · 1 equipo</div>
-      </div>
-      <div class="cn-item">
-        <div class="cn-name">Office 2021</div>
-        <div class="cn-price">S/70</div>
-        <div class="cn-type">Permanente · 1 equipo</div>
+  <section class="office-compare-card" aria-label="Comparativa rápida de licencias Office">
+    <div class="office-compare-head">
+      <div>
+        <h2>📊 ¿Cuál Office te conviene elegir?</h2>
+        <p>Diferencias reales para decidir en 10 segundos según tu equipo y uso.</p>
       </div>
     </div>
-  </div>
 
-</div>
+    <div class="office-compare-scroll">
+      <table class="office-compare-table">
+        <thead>
+          <tr>
+            <th>Característica</th>
+            <th class="col-365">
+              <span class="cmp-plan-tag">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="4" fill="#D83B01"/><path d="M8 16V8l6-2 2 1v10l-2 1-6-2z" fill="#fff"/></svg>
+                Microsoft 365 🔥
+              </span>
+              <span class="cmp-sub-price">S/ 100 / año · El más comprado</span>
+            </th>
+            <th>
+              <span class="cmp-plan-tag">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="4" fill="#0078D4"/><path d="M8 16V8l6-2 2 1v10l-2 1-6-2z" fill="#fff"/></svg>
+                Office 2021 Pro Plus
+              </span>
+              <span class="cmp-sub-price">S/ 70 · Pago único</span>
+            </th>
+            <th>
+              <span class="cmp-plan-tag">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="4" fill="#217346"/><path d="M8 16V8l6-2 2 1v10l-2 1-6-2z" fill="#fff"/></svg>
+                Office 2019 Pro Plus
+              </span>
+              <span class="cmp-sub-price">S/ 50 · Pago único</span>
+            </th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Modalidad</td>
+            <td class="col-365"><strong>Suscripción anual</strong> (renovable)</td>
+            <td><strong>De por vida</strong> (1 solo pago)</td>
+            <td><strong>De por vida</strong> (1 solo pago)</td>
+          </tr>
+          <tr>
+            <td>Dispositivos</td>
+            <td class="col-365"><span class="cmp-yes">✓ Hasta 5 equipos a la vez</span></td>
+            <td>1 PC (Windows 10 / 11)</td>
+            <td>1 PC (Windows 10 / 11)</td>
+          </tr>
+          <tr>
+            <td>Mac, Android e iOS</td>
+            <td class="col-365"><span class="cmp-yes">✓ Sí, multiplataforma</span></td>
+            <td><span class="cmp-no">✕ Solo Windows</span></td>
+            <td><span class="cmp-no">✕ Solo Windows</span></td>
+          </tr>
+          <tr>
+            <td>1 TB en OneDrive</td>
+            <td class="col-365"><span class="cmp-yes">✓ Incluido (1,000 GB nube)</span></td>
+            <td><span class="cmp-no">✕ Sin almacenamiento nube</span></td>
+            <td><span class="cmp-no">✕ Sin almacenamiento nube</span></td>
+          </tr>
+          <tr>
+            <td>Apps incluidas</td>
+            <td class="col-365">Word, Excel, PowerPoint, Outlook, OneNote</td>
+            <td>Word, Excel, PowerPoint, Outlook + Publisher y Access</td>
+            <td>Word, Excel, PowerPoint, Outlook + Publisher y Access</td>
+          </tr>
+          <tr>
+            <td>Ideal para…</td>
+            <td class="col-365">Quien usa <strong>PC + celular/Mac</strong> y guarda archivos en la nube</td>
+            <td>Quien quiere <strong>interfaz moderna</strong> sin pagar cada año</td>
+            <td>Quien busca <strong>gastar lo mínimo</strong> en 1 sola PC Windows</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="office-compare-tip">
+      <div><strong>💡 Regla rápida:</strong> Si usas varios equipos o quieres <strong>1 TB en OneDrive</strong>, elige <strong>Microsoft 365</strong>. Si solo usas <strong>1 PC Windows</strong> y no quieres renovar nunca más, elige <strong>Office 2021</strong> (más moderno) o <strong>2019</strong> (más económico).</div>
+      <a href="https://wa.me/51925244643?text=Hola%20JNxKeys,%20tengo%20dudas%20entre%20Microsoft%20365,%20Office%202021%20u%20Office%202019.%20%C2%BFCu%C3%A1l%20me%20recomiendas%3F" target="_blank" onclick="gtag('event','whatsapp_click',{product:'Office',item:'Comparativa_Asesoria',location:'compare_table'})">¿Dudas? Te asesoro por WhatsApp ↗</a>
+    </div>
+  </section></div>
 <div class="bnav"><div class="bnav-inner">
   <button class="nbtn p" onclick="goScreen('s2')">¿Es seguro? →</button>
   <button class="nbtn s" onclick="goScreen('s3')">Cómo pagar</button>
