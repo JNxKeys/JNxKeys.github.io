@@ -1066,6 +1066,18 @@ h1.hero em { font-style: italic; color: var(--ms-blue); }
     }
     .prod-card:hover .office-cta-btn { background: #D83B01; }
     .prod-card.featured-pack:hover .office-cta-btn { background: #2563EB; }
+    .office-three-grid {
+      display: grid !important;
+      grid-template-columns: 1fr !important;
+      gap: 20px !important;
+      margin-bottom: 28px !important;
+    }
+    @media (min-width: 900px) {
+      .office-three-grid {
+        grid-template-columns: repeat(3, 1fr) !important;
+        gap: 22px !important;
+      }
+    }
 </style>
 </head>
 <body>
@@ -1168,32 +1180,44 @@ h1.hero em { font-style: italic; color: var(--ms-blue); }
     </div>
 
     <div class="hero-tiktok-col">
-      <div class="tiktok-card-widget">
-        <div class="tiktok-card-head">
-          <div class="tiktok-user-info">
-            <svg width="18" height="18" viewBox="0 0 24 24"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 11-2.89-2.89c.28 0 .54.04.79.1v-3.5a6.37 6.37 0 105.55 6.29V9a8.16 8.16 0 005.15 1.83V7.37a4.85 4.85 0 01-1.38-.68z"/></svg>
-            @jnxkeys
+      <!-- MEGA PACK MICROSOFT 365 + GOOGLE AI 2TB + CANVA -->
+      <div class="prod-card featured-pack" id="combo-office-google-canva" onclick="window.open('https://wa.me/51925244643?text=Hola,%20me%20interesa%20el%20Pack%20Microsoft%20365%20%2B%20Google%20AI%20Plus%202TB%20con%20Canva%20Pro%20gratis', '_blank'); gtag('event','whatsapp_click',{product:'Office',item:'Microsoft 365 + Google AI Plus 2TB + Canva',location:'product_card'})">
+        <div>
+          <div class="office-popular-ribbon">🎁 Mega Pack Oferta · Canva Pro GRATIS ✨</div>
+          <div class="office-head-row">
+            <div>
+              <div class="office-title">M365 + Google AI 2TB + Canva</div>
+              <div class="office-sub">Ofimática + IA + Diseño · 1 Año</div>
+            </div>
+            <div class="office-anchor blue">
+              <span class="office-anchor-lbl">Ahorro</span>
+              <span class="office-anchor-val">-23%</span>
+            </div>
           </div>
-          <span class="tiktok-badge-pill">TikTok Demo</span>
+          <div class="office-price-box">
+            <div><span class="office-price-old">S/ 285</span><span class="office-save-pill" style="background:#DBEAFE; color:#1E40AF;">Ahorras S/ 65</span></div>
+            <div class="office-price-main"><span class="office-price-big">S/220</span><span class="office-price-period">/ 1 año</span></div>
+          </div>
+          <ul class="office-checklist">
+            <li><span class="chk">✓</span><span><strong>Microsoft 365 Anual</strong> (Office completo + 1 TB OneDrive)</span></li>
+            <li><span class="chk">✓</span><span><strong>Google AI Plus 2TB Anual</strong> (400 GB + Meet 24h + Gemini IA)</span></li>
+            <li><span class="chk">✓</span><span><strong>¡GRATIS! Canva Pro 1 Año</strong> (Magic Studio + quitar fondos)</span></li>
+          </ul>
+          <div class="combo-hero-img-box" style="margin-bottom: 14px; border-radius: 12px; overflow: hidden; border: 1px solid #BFDBFE;">
+            <img src="/assets/img/combo_365_google_canva.jpg" alt="Mega Combo Microsoft 365 + Google AI + Canva Pro" style="width: 100%; height: auto; display: block; object-fit: cover;">
+          </div>
         </div>
-
-        <div class="tiktok-player-box">
-          <iframe class="tiktok-embed-frame" src="https://www.tiktok.com/embed/v2/7680526617315249415" loading="lazy" allow="encrypted-media;" allowfullscreen title="Microsoft 365 en TikTok"></iframe>
-          <a class="tiktok-main-play-btn" href="https://www.tiktok.com/@jnxkeys/video/7680526617315249415" target="_blank" rel="noopener">
-            ▶ Ver Video en @jnxkeys ↗
-          </a>
+        <div class="office-cta-row">
+          <button class="card-share-btn" type="button" aria-label="Compartir producto" onclick="event.stopPropagation(); shareProduct('Microsoft 365 + Google AI Plus 2TB + Canva', 'S/220', 'combo-office-google-canva')"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81 1.66 0 3-1.34 3-3s-1.34-3-3-3-3 1.34-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9c-1.66 0-3 1.34-3 3s1.34 3 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.16c-.05.21-.08.43-.08.65 0 1.61 1.31 2.92 2.92 2.92 1.61 0 2.92-1.31 2.92-2.92s-1.31-2.92-2.92-2.92z"/></svg></button>
+          <div class="office-cta-btn">Elegir Pack ↗</div>
         </div>
-
-        <a class="tiktok-channel-link" href="https://www.tiktok.com/@jnxkeys" target="_blank">
-          Ver canal @jnxkeys en TikTok ↗
-        </a>
       </div>
     </div>
   </div>
 
-  <div class="grid-click-hint">💬 <span>Haz clic en cualquier plan para solicitar tu licencia al instante por WhatsApp</span></div>
+  <div class="grid-click-hint" style="margin-bottom: 16px;">💬 <span>Haz clic en cualquier plan de Office para solicitar tu licencia al instante por WhatsApp</span></div>
 
-  <div class="top-cards-grid">
+  <div class="office-three-grid">
 
     <!-- MICROSOFT 365 -->
     <div class="prod-card" id="office-365" onclick="window.open('https://wa.me/51925244643?text=Hola,%20me%20interesa%20Microsoft%20365%20Anual', '_blank'); gtag('event','whatsapp_click',{product:'Office',item:'Microsoft 365',location:'product_card'})">
@@ -1225,45 +1249,6 @@ h1.hero em { font-style: italic; color: var(--ms-blue); }
         <div class="office-cta-btn">Elegir plan ↗</div>
       </div>
     </div>
-
-    <!-- MEGA PACK MICROSOFT 365 + GOOGLE AI 2TB + CANVA -->
-    <div class="prod-card featured-pack" id="combo-office-google-canva" onclick="window.open('https://wa.me/51925244643?text=Hola,%20me%20interesa%20el%20Pack%20Microsoft%20365%20%2B%20Google%20AI%20Plus%202TB%20con%20Canva%20Pro%20gratis', '_blank'); gtag('event','whatsapp_click',{product:'Office',item:'Microsoft 365 + Google AI Plus 2TB + Canva',location:'product_card'})">
-      <div>
-        <div class="office-popular-ribbon">🎁 Mega Pack Oferta · Canva Pro GRATIS ✨</div>
-        <div class="office-head-row">
-          <div>
-            <div class="office-title">M365 + Google AI 2TB + Canva</div>
-            <div class="office-sub">Ofimática + IA + Diseño · 1 Año</div>
-          </div>
-          <div class="office-anchor blue">
-            <span class="office-anchor-lbl">Ahorro</span>
-            <span class="office-anchor-val">-23%</span>
-          </div>
-        </div>
-        <div class="office-price-box">
-          <div><span class="office-price-old">S/ 285</span><span class="office-save-pill" style="background:#DBEAFE; color:#1E40AF;">Ahorras S/ 65</span></div>
-          <div class="office-price-main"><span class="office-price-big">S/220</span><span class="office-price-period">/ 1 año</span></div>
-        </div>
-        <ul class="office-checklist">
-          <li><span class="chk">✓</span><span><strong>Microsoft 365 Anual</strong> (Office completo + 1 TB OneDrive)</span></li>
-          <li><span class="chk">✓</span><span><strong>Google AI Plus 2TB Anual</strong> (400 GB + Meet 24h + Gemini IA)</span></li>
-          <li><span class="chk">✓</span><span><strong>¡GRATIS! Canva Pro 1 Año</strong> (Magic Studio + quitar fondos)</span></li>
-        </ul>
-        <div class="combo-hero-img-box" style="margin-bottom: 14px; border-radius: 12px; overflow: hidden; border: 1px solid #BFDBFE;">
-          <img src="/assets/img/combo_365_google_canva.jpg" alt="Mega Combo Microsoft 365 + Google AI + Canva Pro" style="width: 100%; height: auto; display: block; object-fit: cover;">
-        </div>
-      </div>
-      <div class="office-cta-row">
-        <button class="card-share-btn" type="button" aria-label="Compartir producto" onclick="event.stopPropagation(); shareProduct('Microsoft 365 + Google AI Plus 2TB + Canva', 'S/220', 'combo-office-google-canva')"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81 1.66 0 3-1.34 3-3s-1.34-3-3-3-3 1.34-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9c-1.66 0-3 1.34-3 3s1.34 3 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.16c-.05.21-.08.43-.08.65 0 1.61 1.31 2.92 2.92 2.92 1.61 0 2.92-1.31 2.92-2.92s-1.31-2.92-2.92-2.92z"/></svg></button>
-        <div class="office-cta-btn">Elegir Pack ↗</div>
-      </div>
-    </div>
-
-  </div>
-
-  <div class="section-sub-title">Licencias Permanentes y Vitalicias (Un solo pago · De por vida)</div>
-
-  <div class="bottom-cards-grid">
 
     <!-- OFFICE 2019 -->
     <div class="prod-card" id="office-2019" onclick="window.open('https://wa.me/51925244643?text=Hola,%20me%20interesa%20Office%202019%20Pro%20Plus', '_blank'); gtag('event','whatsapp_click',{product:'Office',item:'Office 2019 Pro Plus',location:'product_card'})">
