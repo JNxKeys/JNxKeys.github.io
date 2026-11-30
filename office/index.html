@@ -986,7 +986,7 @@ h1.hero em { font-style: italic; color: var(--ms-blue); }
       color: #C2410C; padding: 2px 8px; border-radius: 100px;
     }
     .prod-card { border-color: #FED7AA !important; }
-    .prod-card.featured { border-color: #D83B01 !important; border-width: 2.5px !important; }
+    .prod-card.featured { border-color: #D83B01 !important; border-width: 2.5px !important; padding-top: 0 !important; box-shadow: 0 18px 40px -10px rgba(216, 59, 1, 0.22) !important; }
     .reviews-footer-badge {
       display: flex; align-items: center; justify-content: center; gap: 8px; flex-wrap: wrap;
       background: #FFFBEB; border: 1px solid #FDE68A; border-radius: 12px;
@@ -1220,8 +1220,9 @@ h1.hero em { font-style: italic; color: var(--ms-blue); }
   <div class="office-three-grid">
 
     <!-- MICROSOFT 365 -->
-    <div class="prod-card" id="office-365" onclick="window.open('https://wa.me/51925244643?text=Hola,%20me%20interesa%20Microsoft%20365%20Anual', '_blank'); gtag('event','whatsapp_click',{product:'Office',item:'Microsoft 365',location:'product_card'})">
+    <div class="prod-card featured" id="office-365" onclick="window.open('https://wa.me/51925244643?text=Hola,%20me%20interesa%20Microsoft%20365%20Anual', '_blank'); gtag('event','whatsapp_click',{product:'Office',item:'Microsoft 365',location:'product_card'})">
       <div>
+        <div class="office-popular-ribbon" style="background: linear-gradient(90deg, #D83B01, #EA580C);">🔥 El más comprado</div>
         <div class="office-head-row">
           <div>
             <div class="office-title">Microsoft 365</div>
@@ -1259,12 +1260,12 @@ h1.hero em { font-style: italic; color: var(--ms-blue); }
             <div class="office-sub">Licencia permanente · 1 PC Windows 10/11</div>
           </div>
           <div class="office-anchor">
-            <span class="office-anchor-lbl">Ahorro</span>
-            <span class="office-anchor-val">-89%</span>
+            <span class="office-anchor-lbl">Licencia</span>
+            <span class="office-anchor-val">Perpetua</span>
           </div>
         </div>
         <div class="office-price-box">
-          <div><span class="office-price-old">S/ 450</span><span class="office-save-pill">Ahorras S/ 400</span></div>
+          <div><span class="office-save-pill">Pago único · De por vida</span></div>
           <div class="office-price-main"><span class="office-price-big">S/50</span><span class="office-price-period">pago único</span></div>
         </div>
         <ul class="office-checklist">
@@ -1290,12 +1291,12 @@ h1.hero em { font-style: italic; color: var(--ms-blue); }
             <div class="office-sub">Licencia permanente · 1 PC Windows 10/11</div>
           </div>
           <div class="office-anchor">
-            <span class="office-anchor-lbl">Ahorro</span>
-            <span class="office-anchor-val">-90%</span>
+            <span class="office-anchor-lbl">Licencia</span>
+            <span class="office-anchor-val">Perpetua</span>
           </div>
         </div>
         <div class="office-price-box">
-          <div><span class="office-price-old">S/ 699</span><span class="office-save-pill">Ahorras S/ 629</span></div>
+          <div><span class="office-save-pill">Pago único · De por vida</span></div>
           <div class="office-price-main"><span class="office-price-big">S/70</span><span class="office-price-period">pago único</span></div>
         </div>
         <ul class="office-checklist">
