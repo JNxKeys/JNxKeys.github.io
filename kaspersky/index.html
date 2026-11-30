@@ -168,7 +168,7 @@
   "aggregateRating": {
     "@type": "AggregateRating",
     "ratingValue": "4.9",
-    "reviewCount": "118",
+    "reviewCount": "50",
     "bestRating": "5",
     "worstRating": "1"
   }
@@ -680,6 +680,245 @@ h1.hero em { font-style: italic; color: var(--k-green); }
         justify-content: center;
       }
     }
+
+    /* MINI-BANNER SEGURIDAD KASPERSKY */
+    .trust-ticker-wrap {
+      margin: 0 0 18px;
+      background: linear-gradient(135deg, #ECFDF5 0%, #F0FDF4 100%);
+      border: 1.5px solid #A7F3D0;
+      border-radius: 16px;
+      padding: 10px 12px;
+      overflow: hidden;
+    }
+    .trust-ticker-track {
+      display: flex;
+      gap: 10px;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      scrollbar-width: none;
+      -ms-overflow-style: none;
+    }
+    .trust-ticker-track::-webkit-scrollbar { display: none; }
+    .trust-chip-card {
+      flex: 0 0 82%;
+      scroll-snap-align: start;
+      background: #FFFFFF;
+      border: 1px solid #D1FAE5;
+      border-radius: 12px;
+      padding: 10px 12px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      box-shadow: 0 4px 12px rgba(0, 166, 81, 0.06);
+    }
+    @media (min-width: 768px) {
+      .trust-ticker-track { display: grid; grid-template-columns: repeat(4, 1fr); overflow: visible; }
+      .trust-chip-card { flex: unset; min-width: 0; }
+    }
+    .trust-chip-icon { font-size: 18px; flex-shrink: 0; }
+    .trust-chip-text { font-size: 11.8px; line-height: 1.35; color: #334155; }
+    .trust-chip-text strong { display: block; font-size: 12px; color: #0F172A; margin-bottom: 1px; }
+
+    .tiktok-embed-frame {
+      width: 100%; height: 360px; border: none; border-radius: 12px;
+      background: #0B1120; margin-bottom: 10px;
+    }
+
+    /* TARJETAS SAAS KASPERSKY EN 1 FILA */
+    .kasp-three-grid {
+      display: grid !important;
+      grid-template-columns: 1fr !important;
+      gap: 20px !important;
+      margin-bottom: 24px !important;
+    }
+    @media (min-width: 900px) {
+      .kasp-three-grid {
+        grid-template-columns: repeat(3, 1fr) !important;
+        gap: 22px !important;
+      }
+    }
+    .prod-card {
+      background: #FFFFFF !important;
+      border: 2px solid #A7F3D0 !important;
+      border-radius: 20px !important;
+      padding: 22px 20px !important;
+      display: flex !important;
+      flex-direction: column !important;
+      justify-content: space-between !important;
+      box-shadow: 0 10px 26px -8px rgba(0, 166, 81, 0.12) !important;
+      cursor: pointer;
+      position: relative;
+      overflow: hidden;
+      transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease !important;
+    }
+    .prod-card:hover {
+      transform: translateY(-4px) !important;
+      border-color: #00A651 !important;
+      box-shadow: 0 18px 36px -8px rgba(0, 166, 81, 0.22) !important;
+    }
+    .prod-card.plus {
+      border: 2.5px solid #007BFF !important;
+      padding-top: 0 !important;
+      box-shadow: 0 18px 40px -10px rgba(0, 123, 255, 0.22) !important;
+    }
+    .prod-card.plus:hover {
+      border-color: #0056B3 !important;
+      box-shadow: 0 18px 40px -8px rgba(0, 123, 255, 0.28) !important;
+    }
+    .prod-card.premium {
+      border: 2px solid #F59E0B !important;
+      box-shadow: 0 10px 26px -8px rgba(217, 119, 6, 0.14) !important;
+    }
+    .prod-card.premium:hover {
+      border-color: #D97706 !important;
+      box-shadow: 0 18px 36px -8px rgba(217, 119, 6, 0.24) !important;
+    }
+    .kasp-popular-ribbon {
+      background: linear-gradient(90deg, #007BFF, #0284C7);
+      color: #FFFFFF; font-family: 'Outfit', sans-serif; font-size: 11px;
+      font-weight: 900; text-transform: uppercase; letter-spacing: 0.06em;
+      text-align: center; padding: 8px 12px; margin: 0 -20px 16px;
+    }
+    .kasp-head-row { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; margin-bottom: 10px; }
+    .kasp-title { font-family: 'Outfit', sans-serif; font-weight: 900; font-size: 19px; color: #0F172A; line-height: 1.2; }
+    .kasp-sub { font-size: 12px; color: #64748B; font-weight: 500; margin-top: 3px; }
+    .kasp-anchor { background: #ECFDF5; border: 1px solid #A7F3D0; border-radius: 8px; padding: 4px 8px; text-align: right; flex-shrink: 0; }
+    .kasp-anchor.blue { background: #EFF6FF; border-color: #BFDBFE; }
+    .kasp-anchor.gold { background: #FFFBEB; border-color: #FDE68A; }
+    .kasp-anchor-lbl { font-size: 8.5px; font-weight: 800; color: #065F46; text-transform: uppercase; display: block; }
+    .kasp-anchor.blue .kasp-anchor-lbl { color: #1E40AF; }
+    .kasp-anchor.gold .kasp-anchor-lbl { color: #92400E; }
+    .kasp-anchor-val { font-size: 11px; font-weight: 900; color: #00A651; }
+    .kasp-anchor.blue .kasp-anchor-val { color: #007BFF; }
+    .kasp-anchor.gold .kasp-anchor-val { color: #D97706; }
+
+    .kasp-price-box { margin: 6px 0 16px; padding-bottom: 14px; border-bottom: 1px solid #F1F5F9; }
+    .kasp-save-pill { font-size: 10.5px; font-weight: 800; background: #D1FAE5; color: #065F46; padding: 3px 9px; border-radius: 100px; display: inline-block; margin-bottom: 6px; }
+    .plus .kasp-save-pill { background: #DBEAFE; color: #1E40AF; }
+    .premium .kasp-save-pill { background: #FEF3C7; color: #92400E; }
+    .kasp-price-main { display: flex; align-items: baseline; gap: 5px; margin-top: 2px; }
+    .kasp-price-big { font-family: 'Outfit', sans-serif; font-weight: 900; font-size: 36px; color: #0F172A; line-height: 1; }
+    .kasp-price-period { font-size: 13px; font-weight: 600; color: #64748B; }
+
+    .kasp-checklist { list-style: none; padding: 0; margin: 0 0 16px; display: flex; flex-direction: column; gap: 9px; }
+    .kasp-checklist li { display: flex; align-items: flex-start; gap: 8px; font-size: 13px; line-height: 1.4; color: #334155; font-weight: 500; }
+    .kasp-checklist li .chk {
+      display: inline-flex; align-items: center; justify-content: center; width: 18px; height: 18px;
+      border-radius: 50%; background: #D1FAE5; color: #00A651; font-size: 11px; font-weight: 900; flex-shrink: 0; margin-top: 1px;
+    }
+    .plus .kasp-checklist li .chk { background: #DBEAFE; color: #007BFF; }
+    .premium .kasp-checklist li .chk { background: #FEF3C7; color: #D97706; }
+
+    .kasp-note-muted { font-size: 11.5px; color: #065F46; background: #ECFDF5; padding: 7px 10px; border-radius: 8px; margin-bottom: 14px; font-weight: 600; }
+    .plus .kasp-note-muted { color: #1E3A8A; background: #EFF6FF; }
+    .premium .kasp-note-muted { color: #92400E; background: #FFFBEB; }
+
+    .kasp-cta-row { display: flex; align-items: center; gap: 8px; margin-top: auto; padding-top: 4px; }
+    .kasp-cta-btn {
+      flex: 1; background: #00A651; color: #FFFFFF; font-family: 'Outfit', sans-serif;
+      font-weight: 800; font-size: 13.5px; text-align: center; padding: 11px 14px;
+      border-radius: 12px; transition: background .15s ease;
+    }
+    .prod-card:hover .kasp-cta-btn { background: #008A43; }
+    .plus .kasp-cta-btn { background: #007BFF; }
+    .prod-card.plus:hover .kasp-cta-btn { background: #0056B3; }
+    .premium .kasp-cta-btn { background: #D97706; }
+    .prod-card.premium:hover .kasp-cta-btn { background: #B45309; }
+
+    .reviews-footer-badge {
+      display: flex; align-items: center; justify-content: center; gap: 8px; flex-wrap: wrap;
+      background: #FFFBEB; border: 1px solid #FDE68A; border-radius: 12px;
+      padding: 10px 16px; margin: 16px 0; font-size: 13px; font-weight: 700; color: #92400E;
+      text-decoration: none; transition: transform .15s ease;
+    }
+    .reviews-footer-badge:hover { transform: translateY(-2px); }
+
+    /* COMPARATIVA VISUAL KASPERSKY */
+    .kasp-compare-card {
+      background: #FFFFFF;
+      border: 1.5px solid #E2E8F0;
+      border-radius: 20px;
+      padding: 22px 20px;
+      margin: 22px 0;
+      box-shadow: 0 10px 28px -10px rgba(15, 23, 42, 0.08);
+    }
+    .kasp-compare-head h2 {
+      font-family: 'Outfit', sans-serif;
+      font-size: 19px;
+      font-weight: 900;
+      color: #0F172A;
+      margin: 0;
+    }
+    .kasp-compare-head p {
+      font-size: 12.5px;
+      color: #64748B;
+      margin: 2px 0 14px;
+    }
+    .kasp-compare-scroll {
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      border: 1px solid #E2E8F0;
+      border-radius: 14px;
+    }
+    .kasp-compare-table {
+      width: 100%;
+      min-width: 560px;
+      border-collapse: collapse;
+      font-size: 13px;
+      text-align: left;
+    }
+    .kasp-compare-table th,
+    .kasp-compare-table td {
+      padding: 12px 14px;
+      border-bottom: 1px solid #F1F5F9;
+      vertical-align: middle;
+    }
+    .kasp-compare-table thead th {
+      background: #F8FAFC;
+      font-family: 'Outfit', sans-serif;
+      font-weight: 800;
+      color: #0F172A;
+      font-size: 13px;
+    }
+    .kasp-compare-table thead th.col-plus {
+      background: #EFF6FF;
+      color: #1D4ED8;
+      border-bottom: 2px solid #007BFF;
+    }
+    .kasp-compare-table tbody tr:last-child td { border-bottom: none; }
+    .kasp-compare-table tbody td:first-child { font-weight: 700; color: #334155; width: 32%; }
+    .kasp-compare-table td.col-plus { background: #F8FBFF; }
+    .cmp-sub-price { display: block; font-size: 11.5px; font-weight: 700; color: #64748B; margin-top: 2px; }
+    .col-plus .cmp-sub-price { color: #007BFF; }
+    .cmp-yes { color: #15803D; font-weight: 700; }
+    .cmp-no { color: #94A3B8; font-weight: 600; }
+    .kasp-compare-tip {
+      margin-top: 14px;
+      background: linear-gradient(135deg, #ECFDF5 0%, #EFF6FF 100%);
+      border: 1px solid #A7F3D0;
+      border-radius: 12px;
+      padding: 12px 14px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 12.5px;
+      color: #1E293B;
+      line-height: 1.45;
+    }
+    .kasp-compare-tip a {
+      background: #00A651;
+      color: #FFFFFF;
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 12px;
+      padding: 8px 14px;
+      border-radius: 10px;
+      white-space: nowrap;
+      transition: background .15s ease;
+    }
+    .kasp-compare-tip a:hover { background: #008A43; }
 </style>
 </head>
 <body>
@@ -703,6 +942,41 @@ h1.hero em { font-style: italic; color: var(--k-green); }
     <span>Pedir por WhatsApp</span>
   </a>
 </header>
+
+<!-- MINI-BANNER CARRUSEL DE SEGURIDAD KASPERSKY -->
+<div class="trust-ticker-wrap" aria-label="Garantías Kaspersky JNxKeys">
+  <div class="trust-ticker-track" id="kaspTrustTrack">
+    <div class="trust-chip-card">
+      <div class="trust-chip-icon">🔑</div>
+      <div class="trust-chip-text">
+        <strong>Activación oficial My Kaspersky</strong>
+        Licencia genuina de 1 año en servidores oficiales
+      </div>
+    </div>
+    <div class="trust-chip-card">
+      <div class="trust-chip-icon">🔧</div>
+      <div class="trust-chip-text">
+        <strong>Instalación remota incluida</strong>
+        Te asistimos paso a paso por WhatsApp sin costo
+      </div>
+    </div>
+    <div class="trust-chip-card">
+      <div class="trust-chip-icon">🇵🇪</div>
+      <div class="trust-chip-text">
+        <strong>Exclusivo para Perú</strong>
+        Activación rápida y segura con Yape, Plin o BCP
+      </div>
+    </div>
+    <div class="trust-chip-card">
+      <div class="trust-chip-icon">🛡️</div>
+      <div class="trust-chip-text">
+        <strong>Garantía todo el año</strong>
+        Soporte directo ante cualquier duda o cambio
+      </div>
+    </div>
+  </div>
+</div>
+
 <div class="topnav">
     <button class="back-btn" onclick="window.location.href='/index.html'">← Inicio </button>
     <div class="step-pill">1 de 3</div>
@@ -711,11 +985,11 @@ h1.hero em { font-style: italic; color: var(--k-green); }
     <div class="d on"></div><div class="d"></div><div class="d"></div>
   </div>
 
-  <!-- HERO GRID CON REPRODUCTOR DE TIKTOK KASPERSKY -->
+  <!-- HERO GRID CON REPRODUCTOR OFICIAL DE TIKTOK KASPERSKY -->
   <div class="hero-grid">
     <div class="hero-text-col">
       <h1 class="hero">Protección total<br>con <em>Kaspersky.</em></h1>
-      <p class="hero-sub">🛡️ <strong>Protección intocable contra virus, ransomware y ciberamenazas</strong>. Navega con VPN ilimitada, protección bancaria y optimización de sistema en tiempo real con licencias 100% genuinas JNxKeys.</p>
+      <p class="hero-sub">🛡️ <strong>Protección avanzada contra virus, ransomware y estafas bancarias</strong>. Navegación segura, protección de pagos en línea y optimización del sistema en tiempo real con licencias 100% genuinas (activación válida en Perú).</p>
     </div>
 
     <div class="hero-tiktok-col">
@@ -725,22 +999,18 @@ h1.hero em { font-style: italic; color: var(--k-green); }
             <svg width="18" height="18" viewBox="0 0 24 24"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 11-2.89-2.89c.28 0 .54.04.79.1v-3.5a6.37 6.37 0 105.55 6.29V9a8.16 8.16 0 005.15 1.83V7.37a4.85 4.85 0 01-1.38-.68z"/></svg>
             @jnxkeys
           </div>
-          <span class="tiktok-badge-pill">TikTok Demo</span>
+          <span class="tiktok-badge-pill">TikTok Oficial</span>
         </div>
 
-        <div class="tiktok-player-box">
-          <div class="tiktok-play-icon">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
-          </div>
-          <div class="tiktok-video-title">Kaspersky Antivirus en TikTok</div>
-          <div class="tiktok-video-sub">Video oficial @jnxkeys · Ver tutorial</div>
-          <a class="tiktok-main-play-btn" href="https://www.tiktok.com/@jnxkeys" target="_blank">
-            ▶ Ver Canal en TikTok
-          </a>
-        </div>
+        <iframe
+          class="tiktok-embed-frame"
+          src="https://www.tiktok.com/embed/@jnxkeys"
+          title="TikTok oficial @jnxkeys — Kaspersky Perú"
+          allow="autoplay; encrypted-media;"
+          loading="lazy"></iframe>
 
         <a class="tiktok-channel-link" href="https://www.tiktok.com/@jnxkeys" target="_blank">
-          Ver canal @jnxkeys en TikTok ↗
+          Ver más videos en @jnxkeys ↗
         </a>
       </div>
     </div>
@@ -748,120 +1018,192 @@ h1.hero em { font-style: italic; color: var(--k-green); }
 
   <div class="grid-click-hint">💬 <span>Haz clic en cualquier plan para solicitar tu licencia al instante por WhatsApp</span></div>
 
-  <div class="prod-cards">
+  <div class="kasp-three-grid">
 
+    <!-- KASPERSKY STANDARD -->
     <div class="prod-card" id="kaspersky-standard" onclick="window.open('https://wa.me/51925244643?text=Deseo%20información%20de%20Kaspersky%20Standard', '_blank'); gtag('event','whatsapp_click',{product:'Kaspersky',item:'Kaspersky Standard',location:'product_card'})">
-      <div class="card-top">
-        <div class="card-head">
-          <div style="display:flex; align-items:center; gap:8px;">
-            <div class="card-name">Kaspersky Standard</div>
-            <span class="std-tag">⚡ Esencial</span>
+      <div>
+        <div class="kasp-head-row">
+          <div>
+            <div class="kasp-title">Kaspersky Standard</div>
+            <div class="kasp-sub">Protección esencial · 1 equipo / 1 año</div>
+          </div>
+          <div class="kasp-anchor">
+            <span class="kasp-anchor-lbl">Nivel</span>
+            <span class="kasp-anchor-val">Esencial</span>
           </div>
         </div>
-        <p class="card-desc">Protección esencial contra virus, malware y amenazas en línea. Seguridad y rendimiento en un solo paquete.</p>
-        <div class="feat-wrap">
-          <span class="feat hi-g">🛡️ Seguridad</span>
-          <span class="feat hi-g">⚡ Rendimiento</span>
-          <span class="feat">🦠 Antivirus &amp; Antimalware</span>
-          <span class="feat">🌐 Protección web</span>
-          <span class="feat">💻 Windows &amp; macOS</span>
-          <span class="feat">🔄 Suscripción 1 año</span>
-          <span class="feat">🔧 Instalación remota incluida</span>
-          <span class="feat">♾️ Reutilizable en el mismo equipo</span>
+        <div class="kasp-price-box">
+          <div><span class="kasp-save-pill">Suscripción 1 año · 1 dispositivo</span></div>
+          <div class="kasp-price-main"><span class="kasp-price-big">S/60</span><span class="kasp-price-period">/ 1 año</span></div>
         </div>
+        <ul class="kasp-checklist">
+          <li><span class="chk">✓</span><span>Antivirus, anti-malware, anti-ransomware y firewall</span></li>
+          <li><span class="chk">✓</span><span><strong>Pagos seguros (Safe Money)</strong> y anti-phishing</span></li>
+          <li><span class="chk">✓</span><span>Optimización de rendimiento y limpieza de PC</span></li>
+          <li><span class="chk">✓</span><span>Windows, macOS, Android e iOS · Reutilizable en tu equipo</span></li>
+        </ul>
+        <div class="kasp-note-muted">🇵🇪 Activación válida solo en Perú · Instalación remota gratis</div>
       </div>
-      <div class="price-row">
-        <div>
-          <div class="price-from">Desde</div>
-          <div class="price-big"><sup>S/</sup>60</div>
-          <div class="price-ref">1 equipo · 1 año</div>
-        </div>
-        <div style="display:flex; align-items:center; gap:8px;">
-          <button class="card-share-btn" type="button" aria-label="Compartir producto" onclick="event.stopPropagation(); shareProduct('Kaspersky Standard', 'S/60', 'kaspersky-standard')"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81 1.66 0 3-1.34 3-3s-1.34-3-3-3-3 1.34-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9c-1.66 0-3 1.34-3 3s1.34 3 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.16c-.05.21-.08.43-.08.65 0 1.61 1.31 2.92 2.92 2.92 1.61 0 2.92-1.31 2.92-2.92s-1.31-2.92-2.92-2.92z"/></svg></button>
-          <div class="card-select-pill">
-            📅 1 año · Elegir plan ↗
-          </div>
-        </div>
+      <div class="kasp-cta-row">
+        <button class="card-share-btn" type="button" aria-label="Compartir producto" onclick="event.stopPropagation(); shareProduct('Kaspersky Standard', 'S/60', 'kaspersky-standard')"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81 1.66 0 3-1.34 3-3s-1.34-3-3-3-3 1.34-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9c-1.66 0-3 1.34-3 3s1.34 3 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.16c-.05.21-.08.43-.08.65 0 1.61 1.31 2.92 2.92 2.92 1.61 0 2.92-1.31 2.92-2.92s-1.31-2.92-2.92-2.92z"/></svg></button>
+        <div class="kasp-cta-btn">Elegir Standard ↗</div>
       </div>
     </div>
 
+    <!-- KASPERSKY PLUS -->
     <div class="prod-card plus" id="kaspersky-plus" onclick="window.open('https://wa.me/51925244643?text=Deseo%20información%20de%20Kaspersky%20Plus', '_blank'); gtag('event','whatsapp_click',{product:'Kaspersky',item:'Kaspersky Plus',location:'product_card'})">
-      <div class="card-top">
-        <div class="card-head">
-          <div style="display:flex; align-items:center; gap:8px;">
-            <div class="card-name">Kaspersky Plus</div>
-            <span class="plus-tag">⭐ Mejor opción</span>
+      <div>
+        <div class="kasp-popular-ribbon">⭐ Recomendado · El más comprado</div>
+        <div class="kasp-head-row">
+          <div>
+            <div class="kasp-title">Kaspersky Plus</div>
+            <div class="kasp-sub">Privacidad avanzada · 1 equipo / 1 año</div>
+          </div>
+          <div class="kasp-anchor blue">
+            <span class="kasp-anchor-lbl">Nivel</span>
+            <span class="kasp-anchor-val">Plus</span>
           </div>
         </div>
-        <p class="card-desc">Todo lo del Standard más privacidad avanzada. Ideal para quienes hacen pagos en línea, trabajan remotamente o manejan datos sensibles.</p>
-        <div class="feat-wrap">
-          <span class="feat hi-b">🛡️ Seguridad</span>
-          <span class="feat hi-b">⚡ Rendimiento</span>
-          <span class="feat hi-b">🔒 Privacidad</span>
-          <span class="feat">🦠 Antivirus &amp; Antimalware</span>
-          <span class="feat">🌐 Protección web avanzada</span>
-          <span class="feat">💳 Protege pagos en línea</span>
-          <span class="feat">🕵️ Anti-rastreo &amp; VPN básico</span>
-          <span class="feat">💻 Windows &amp; macOS</span>
-          <span class="feat">🔄 Suscripción 1 año</span>
-          <span class="feat">🔧 Instalación remota incluida</span>
-          <span class="feat">♾️ Reutilizable en el mismo equipo</span>
+        <div class="kasp-price-box">
+          <div><span class="kasp-save-pill">Suscripción 1 año · 1 dispositivo</span></div>
+          <div class="kasp-price-main"><span class="kasp-price-big" style="color:#007BFF;">S/75</span><span class="kasp-price-period">/ 1 año</span></div>
         </div>
+        <ul class="kasp-checklist">
+          <li><span class="chk">✓</span><span><strong>Todo lo de Standard</strong> (antivirus, firewall y pagos seguros)</span></li>
+          <li><span class="chk">✓</span><span><strong>Gestor de contraseñas</strong> (Kaspersky Password Manager)</span></li>
+          <li><span class="chk">✓</span><span><strong>Detector de fugas de datos</strong> y navegación anti-rastreo</span></li>
+          <li><span class="chk">✓</span><span><strong>Monitor de salud de disco (SSD/HDD)</strong> y soporte remoto</span></li>
+        </ul>
+        <div class="kasp-note-muted">🇵🇪 Activación válida solo en Perú · Instalación remota gratis</div>
       </div>
-      <div class="price-row">
-        <div>
-          <div class="price-from">Desde</div>
-          <div class="price-big"><sup>S/</sup>75</div>
-          <div class="price-ref">1 equipo · 1 año</div>
-        </div>
-        <div style="display:flex; align-items:center; gap:8px;">
-          <button class="card-share-btn" type="button" aria-label="Compartir producto" onclick="event.stopPropagation(); shareProduct('Kaspersky Plus', 'S/75', 'kaspersky-plus')"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81 1.66 0 3-1.34 3-3s-1.34-3-3-3-3 1.34-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9c-1.66 0-3 1.34-3 3s1.34 3 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.16c-.05.21-.08.43-.08.65 0 1.61 1.31 2.92 2.92 2.92 1.61 0 2.92-1.31 2.92-2.92s-1.31-2.92-2.92-2.92z"/></svg></button>
-          <div class="card-select-pill">
-            📅 1 año · Elegir plan ↗
-          </div>
-        </div>
+      <div class="kasp-cta-row">
+        <button class="card-share-btn" type="button" aria-label="Compartir producto" onclick="event.stopPropagation(); shareProduct('Kaspersky Plus', 'S/75', 'kaspersky-plus')"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81 1.66 0 3-1.34 3-3s-1.34-3-3-3-3 1.34-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9c-1.66 0-3 1.34-3 3s1.34 3 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.16c-.05.21-.08.43-.08.65 0 1.61 1.31 2.92 2.92 2.92 1.61 0 2.92-1.31 2.92-2.92s-1.31-2.92-2.92-2.92z"/></svg></button>
+        <div class="kasp-cta-btn">Elegir Plus ↗</div>
       </div>
     </div>
 
+    <!-- KASPERSKY PREMIUM -->
     <div class="prod-card premium" id="kaspersky-premium" onclick="window.open('https://wa.me/51925244643?text=Deseo%20información%20de%20Kaspersky%20Premium', '_blank'); gtag('event','whatsapp_click',{product:'Kaspersky',item:'Kaspersky Premium',location:'product_card'})">
-      <div class="card-top">
-        <div class="card-head">
-          <div style="display:flex; align-items:center; gap:8px;">
-            <div class="card-name">Kaspersky Premium</div>
-            <span class="premium-tag">👑 Máxima protección</span>
+      <div>
+        <div class="kasp-head-row">
+          <div>
+            <div class="kasp-title">Kaspersky Premium</div>
+            <div class="kasp-sub">Máxima protección · 1 equipo / 1 año</div>
+          </div>
+          <div class="kasp-anchor gold">
+            <span class="kasp-anchor-lbl">Nivel</span>
+            <span class="kasp-anchor-val">Premium</span>
           </div>
         </div>
-        <p class="card-desc">Todo lo del Plus más soporte prioritario y herramientas de identidad digital. Para quien no quiere dejar nada al azar.</p>
-        <div class="feat-wrap">
-          <span class="feat hi-gold">🛡️ Seguridad</span>
-          <span class="feat hi-gold">⚡ Rendimiento</span>
-          <span class="feat hi-gold">🔒 Privacidad</span>
-          <span class="feat">🦠 Antivirus &amp; Antimalware</span>
-          <span class="feat">🌐 Protección web avanzada</span>
-          <span class="feat">💳 Protege pagos en línea</span>
-          <span class="feat">🕵️ Anti-rastreo &amp; VPN ilimitado</span>
-          <span class="feat">🆔 Protección de identidad</span>
-          <span class="feat">💻 Windows &amp; macOS</span>
-          <span class="feat">🔄 Suscripción 1 año</span>
-          <span class="feat">🔧 Instalación remota incluida</span>
+        <div class="kasp-price-box">
+          <div><span class="kasp-save-pill">Suscripción 1 año · 1 dispositivo</span></div>
+          <div class="kasp-price-main"><span class="kasp-price-big" style="color:#B45309;">S/90</span><span class="kasp-price-period">/ 1 año</span></div>
         </div>
+        <ul class="kasp-checklist">
+          <li><span class="chk">✓</span><span><strong>Todo lo de Plus</strong> (antivirus, contraseñas y fugas de datos)</span></li>
+          <li><span class="chk">✓</span><span><strong>Bóveda de identidad</strong> para documentos y monitoreo anti-robo</span></li>
+          <li><span class="chk">✓</span><span><strong>Monitor Wi-Fi / Smart Home</strong> y alerta de acceso remoto</span></li>
+          <li><span class="chk">✓</span><span><strong>Soporte técnico prioritario 24/7</strong> de Kaspersky</span></li>
+        </ul>
+        <div class="kasp-note-muted">🇵🇪 Activación válida solo en Perú · Instalación remota gratis</div>
       </div>
-      <div class="price-row">
-        <div>
-          <div class="price-from">Desde</div>
-          <div class="price-big"><sup>S/</sup>90</div>
-          <div class="price-ref">1 equipo · 1 año</div>
-        </div>
-        <div style="display:flex; align-items:center; gap:8px;">
-          <button class="card-share-btn" type="button" aria-label="Compartir producto" onclick="event.stopPropagation(); shareProduct('Kaspersky Premium', 'S/90', 'kaspersky-premium')"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81 1.66 0 3-1.34 3-3s-1.34-3-3-3-3 1.34-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9c-1.66 0-3 1.34-3 3s1.34 3 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.16c-.05.21-.08.43-.08.65 0 1.61 1.31 2.92 2.92 2.92 1.61 0 2.92-1.31 2.92-2.92s-1.31-2.92-2.92-2.92z"/></svg></button>
-          <div class="card-select-pill">
-            📅 1 año · Elegir plan ↗
-          </div>
-        </div>
+      <div class="kasp-cta-row">
+        <button class="card-share-btn" type="button" aria-label="Compartir producto" onclick="event.stopPropagation(); shareProduct('Kaspersky Premium', 'S/90', 'kaspersky-premium')"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81 1.66 0 3-1.34 3-3s-1.34-3-3-3-3 1.34-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9c-1.66 0-3 1.34-3 3s1.34 3 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.16c-.05.21-.08.43-.08.65 0 1.61 1.31 2.92 2.92 2.92 1.61 0 2.92-1.31 2.92-2.92s-1.31-2.92-2.92-2.92z"/></svg></button>
+        <div class="kasp-cta-btn">Elegir Premium ↗</div>
       </div>
     </div>
 
   </div>
+
+  <a href="/opiniones/" class="reviews-footer-badge">⭐ Clientes satisfechos en todo Perú (+50 usuarios activos · +2 años) · Ver opiniones ↗</a>
+
+  <!-- COMPARATIVA KASPERSKY -->
+  <section class="kasp-compare-card" aria-label="Comparativa Kaspersky Standard vs Plus vs Premium">
+    <div class="kasp-compare-head">
+      <h2>📊 ¿Standard, Plus o Premium?</h2>
+      <p>Compara qué incluye cada nivel para elegir la protección exacta para tu equipo.</p>
+    </div>
+
+    <div class="kasp-compare-scroll">
+      <table class="kasp-compare-table">
+        <thead>
+          <tr>
+            <th>Característica</th>
+            <th>
+              Standard
+              <span class="cmp-sub-price">S/ 60 · 1 año</span>
+            </th>
+            <th class="col-plus">
+              Plus ⭐
+              <span class="cmp-sub-price">S/ 75 · El más comprado</span>
+            </th>
+            <th>
+              Premium 👑
+              <span class="cmp-sub-price">S/ 90 · 1 año</span>
+            </th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Antivirus, Anti-ransomware y Firewall</td>
+            <td><span class="cmp-yes">✓ Incluido</span></td>
+            <td class="col-plus"><span class="cmp-yes">✓ Incluido</span></td>
+            <td><span class="cmp-yes">✓ Incluido</span></td>
+          </tr>
+          <tr>
+            <td>Pagos seguros (Safe Money) y Anti-phishing</td>
+            <td><span class="cmp-yes">✓ Incluido</span></td>
+            <td class="col-plus"><span class="cmp-yes">✓ Incluido</span></td>
+            <td><span class="cmp-yes">✓ Incluido</span></td>
+          </tr>
+          <tr>
+            <td>Optimización y limpieza de rendimiento</td>
+            <td><span class="cmp-yes">✓ Incluido</span></td>
+            <td class="col-plus"><span class="cmp-yes">✓ Incluido</span></td>
+            <td><span class="cmp-yes">✓ Incluido</span></td>
+          </tr>
+          <tr>
+            <td>Gestor de contraseñas (Password Manager)</td>
+            <td><span class="cmp-no">✕ No incluido</span></td>
+            <td class="col-plus"><span class="cmp-yes">✓ Incluido</span></td>
+            <td><span class="cmp-yes">✓ Incluido</span></td>
+          </tr>
+          <tr>
+            <td>Detector de fugas de datos y salud de disco</td>
+            <td><span class="cmp-no">✕ No incluido</span></td>
+            <td class="col-plus"><span class="cmp-yes">✓ Incluido</span></td>
+            <td><span class="cmp-yes">✓ Incluido</span></td>
+          </tr>
+          <tr>
+            <td>Bóveda de identidad, Monitor Wi-Fi y acceso remoto</td>
+            <td><span class="cmp-no">✕ No incluido</span></td>
+            <td class="col-plus"><span class="cmp-no">✕ No incluido</span></td>
+            <td><span class="cmp-yes">✓ Incluido</span></td>
+          </tr>
+          <tr>
+            <td>Soporte técnico prioritario 24/7</td>
+            <td><span class="cmp-no">✕ Estándar</span></td>
+            <td class="col-plus"><span class="cmp-no">✕ Estándar</span></td>
+            <td><span class="cmp-yes">✓ Prioritario 24/7</span></td>
+          </tr>
+          <tr>
+            <td>Ideal para…</td>
+            <td>Uso diario con <strong>protección antivirus y bancaria esencial</strong></td>
+            <td class="col-plus"><strong>Trabajo, banca y privacidad</strong> (contraseñas + alertas de filtración)</td>
+            <td>Quien busca <strong>protección de identidad, red Wi-Fi y soporte VIP</strong></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="kasp-compare-tip">
+      <div><strong>💡 Regla rápida:</strong> Con <strong>Standard (S/ 60)</strong> ya tienes el motor antivirus y pagos seguros completos. Por solo <strong>+S/ 15</strong>, <strong>Plus (S/ 75)</strong> añade gestor de contraseñas, detector de fugas de datos y monitor de disco.</div>
+      <a href="https://wa.me/51925244643?text=Hola%20JNxKeys,%20tengo%20dudas%20entre%20Kaspersky%20Standard,%20Plus%20y%20Premium.%20%C2%BFCu%C3%A1l%20me%20recomiendas%3F" target="_blank" onclick="gtag('event','whatsapp_click',{product:'Kaspersky',item:'Comparativa_Asesoria',location:'compare_table'})">Consultar por WhatsApp ↗</a>
+    </div>
+  </section>
+
+
 
   <div class="install-note">
     <span>🔧</span>
@@ -1174,6 +1516,18 @@ if (location.hash) {
   const target = document.getElementById(location.hash.slice(1));
   if (target) target.scrollIntoView();
 }
+
+(function initKaspTrustCarousel() {
+  const track = document.getElementById('kaspTrustTrack');
+  if (!track || window.innerWidth >= 768) return;
+  let idx = 0;
+  setInterval(() => {
+    const cards = track.querySelectorAll('.trust-chip-card');
+    if (!cards.length) return;
+    idx = (idx + 1) % cards.length;
+    track.scrollTo({ left: cards[idx].offsetLeft - track.offsetLeft, behavior: 'smooth' });
+  }, 2400);
+})();
 </script>
 <script src="/assets/js/ad-loader.js"></script>
     <script src="/assets/js/jnx-telemetry.js"></script>
