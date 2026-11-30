@@ -126,7 +126,7 @@
   "aggregateRating": {
     "@type": "AggregateRating",
     "ratingValue": "4.9",
-    "reviewCount": "164",
+    "reviewCount": "50",
     "bestRating": "5",
     "worstRating": "1"
   }
@@ -696,6 +696,213 @@ h1.hero em { font-style: italic; color: var(--win); }
         justify-content: center;
       }
     }
+
+    /* MINI-BANNER SEGURIDAD WINDOWS */
+    .trust-ticker-wrap {
+      margin: 0 0 18px;
+      background: linear-gradient(135deg, #EFF6FF 0%, #F0F9FF 100%);
+      border: 1.5px solid #BFDBFE;
+      border-radius: 16px;
+      padding: 10px 12px;
+      overflow: hidden;
+    }
+    .trust-ticker-track {
+      display: flex;
+      gap: 10px;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      scrollbar-width: none;
+      -ms-overflow-style: none;
+    }
+    .trust-ticker-track::-webkit-scrollbar { display: none; }
+    .trust-chip-card {
+      flex: 0 0 82%;
+      scroll-snap-align: start;
+      background: #FFFFFF;
+      border: 1px solid #DBEAFE;
+      border-radius: 12px;
+      padding: 10px 12px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      box-shadow: 0 4px 12px rgba(0, 120, 212, 0.06);
+    }
+    @media (min-width: 768px) {
+      .trust-ticker-track { display: grid; grid-template-columns: repeat(4, 1fr); overflow: visible; }
+      .trust-chip-card { flex: unset; min-width: 0; }
+    }
+    .trust-chip-icon { font-size: 18px; flex-shrink: 0; }
+    .trust-chip-text { font-size: 11.8px; line-height: 1.35; color: #334155; }
+    .trust-chip-text strong { display: block; font-size: 12px; color: #0F172A; margin-bottom: 1px; }
+
+    .tiktok-embed-frame {
+      width: 100%; height: 360px; border: none; border-radius: 12px;
+      background: #0B1120; margin-bottom: 10px;
+    }
+
+    /* TARJETAS SAAS WINDOWS */
+    .win-two-grid {
+      display: grid !important;
+      grid-template-columns: 1fr !important;
+      gap: 20px !important;
+      margin-bottom: 24px !important;
+    }
+    @media (min-width: 768px) {
+      .win-two-grid {
+        grid-template-columns: repeat(2, 1fr) !important;
+        gap: 24px !important;
+      }
+    }
+    .prod-card {
+      background: #FFFFFF !important;
+      border: 2px solid #BFDBFE !important;
+      border-radius: 20px !important;
+      padding: 22px 20px !important;
+      display: flex !important;
+      flex-direction: column !important;
+      justify-content: space-between !important;
+      box-shadow: 0 10px 26px -8px rgba(0, 120, 212, 0.12) !important;
+      cursor: pointer;
+      position: relative;
+      overflow: hidden;
+      transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease !important;
+    }
+    .prod-card:hover {
+      transform: translateY(-4px) !important;
+      border-color: #0078D4 !important;
+      box-shadow: 0 18px 36px -8px rgba(0, 120, 212, 0.22) !important;
+    }
+    .prod-card.top {
+      border: 2.5px solid #0078D4 !important;
+      padding-top: 0 !important;
+      box-shadow: 0 18px 40px -10px rgba(0, 120, 212, 0.24) !important;
+    }
+    .prod-card.top::before { display: none !important; }
+    .win-popular-ribbon {
+      background: linear-gradient(90deg, #0078D4, #0284C7);
+      color: #FFFFFF; font-family: 'Outfit', sans-serif; font-size: 11px;
+      font-weight: 900; text-transform: uppercase; letter-spacing: 0.06em;
+      text-align: center; padding: 8px 12px; margin: 0 -20px 16px;
+    }
+    .win-head-row { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; margin-bottom: 10px; }
+    .win-title { font-family: 'Outfit', sans-serif; font-weight: 900; font-size: 20px; color: #0F172A; line-height: 1.2; }
+    .win-sub { font-size: 12px; color: #64748B; font-weight: 500; margin-top: 3px; }
+    .win-anchor { background: #EFF6FF; border: 1px solid #BFDBFE; border-radius: 8px; padding: 4px 8px; text-align: right; flex-shrink: 0; }
+    .win-anchor-lbl { font-size: 8.5px; font-weight: 800; color: #1E40AF; text-transform: uppercase; display: block; }
+    .win-anchor-val { font-size: 11px; font-weight: 900; color: #0078D4; }
+    .win-price-box { margin: 6px 0 16px; padding-bottom: 14px; border-bottom: 1px solid #F1F5F9; }
+    .win-save-pill { font-size: 10.5px; font-weight: 800; background: #DBEAFE; color: #1E40AF; padding: 3px 9px; border-radius: 100px; display: inline-block; margin-bottom: 6px; }
+    .win-price-main { display: flex; align-items: baseline; gap: 5px; margin-top: 2px; }
+    .win-price-big { font-family: 'Outfit', sans-serif; font-weight: 900; font-size: 36px; color: #0F172A; line-height: 1; }
+    .win-price-period { font-size: 13px; font-weight: 600; color: #64748B; }
+    .win-checklist { list-style: none; padding: 0; margin: 0 0 16px; display: flex; flex-direction: column; gap: 9px; }
+    .win-checklist li { display: flex; align-items: flex-start; gap: 8px; font-size: 13px; line-height: 1.4; color: #334155; font-weight: 500; }
+    .win-checklist li .chk {
+      display: inline-flex; align-items: center; justify-content: center; width: 18px; height: 18px;
+      border-radius: 50%; background: #DBEAFE; color: #0078D4; font-size: 11px; font-weight: 900; flex-shrink: 0; margin-top: 1px;
+    }
+    .win-note-muted { font-size: 11.5px; color: #1E3A8A; background: #EFF6FF; padding: 7px 10px; border-radius: 8px; margin-bottom: 14px; font-weight: 600; }
+    .win-cta-row { display: flex; align-items: center; gap: 8px; margin-top: auto; padding-top: 4px; }
+    .win-cta-btn {
+      flex: 1; background: #0078D4; color: #FFFFFF; font-family: 'Outfit', sans-serif;
+      font-weight: 800; font-size: 13.5px; text-align: center; padding: 11px 14px;
+      border-radius: 12px; transition: background .15s ease;
+    }
+    .prod-card:hover .win-cta-btn { background: #005A9E; }
+
+    .reviews-footer-badge {
+      display: flex; align-items: center; justify-content: center; gap: 8px; flex-wrap: wrap;
+      background: #FFFBEB; border: 1px solid #FDE68A; border-radius: 12px;
+      padding: 10px 16px; margin: 16px 0; font-size: 13px; font-weight: 700; color: #92400E;
+      text-decoration: none; transition: transform .15s ease;
+    }
+    .reviews-footer-badge:hover { transform: translateY(-2px); }
+
+    /* COMPARATIVA VISUAL WINDOWS */
+    .win-compare-card {
+      background: #FFFFFF;
+      border: 1.5px solid #E2E8F0;
+      border-radius: 20px;
+      padding: 22px 20px;
+      margin: 22px 0;
+      box-shadow: 0 10px 28px -10px rgba(15, 23, 42, 0.08);
+    }
+    .win-compare-head h2 {
+      font-family: 'Outfit', sans-serif;
+      font-size: 19px;
+      font-weight: 900;
+      color: #0F172A;
+      margin: 0;
+    }
+    .win-compare-head p {
+      font-size: 12.5px;
+      color: #64748B;
+      margin: 2px 0 14px;
+    }
+    .win-compare-scroll {
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      border: 1px solid #E2E8F0;
+      border-radius: 14px;
+    }
+    .win-compare-table {
+      width: 100%;
+      min-width: 500px;
+      border-collapse: collapse;
+      font-size: 13px;
+      text-align: left;
+    }
+    .win-compare-table th,
+    .win-compare-table td {
+      padding: 12px 14px;
+      border-bottom: 1px solid #F1F5F9;
+      vertical-align: middle;
+    }
+    .win-compare-table thead th {
+      background: #F8FAFC;
+      font-family: 'Outfit', sans-serif;
+      font-weight: 800;
+      color: #0F172A;
+      font-size: 13px;
+    }
+    .win-compare-table thead th.col-w11 {
+      background: #EFF6FF;
+      color: #1D4ED8;
+      border-bottom: 2px solid #0078D4;
+    }
+    .win-compare-table tbody tr:last-child td { border-bottom: none; }
+    .win-compare-table tbody td:first-child { font-weight: 700; color: #334155; width: 28%; }
+    .win-compare-table td.col-w11 { background: #F8FBFF; }
+    .cmp-sub-price { display: block; font-size: 11.5px; font-weight: 700; color: #64748B; margin-top: 2px; }
+    .col-w11 .cmp-sub-price { color: #0078D4; }
+    .cmp-yes { color: #15803D; font-weight: 700; }
+    .win-compare-tip {
+      margin-top: 14px;
+      background: linear-gradient(135deg, #EFF6FF 0%, #F0F9FF 100%);
+      border: 1px solid #BFDBFE;
+      border-radius: 12px;
+      padding: 12px 14px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 12.5px;
+      color: #1E293B;
+      line-height: 1.45;
+    }
+    .win-compare-tip a {
+      background: #0078D4;
+      color: #FFFFFF;
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 12px;
+      padding: 8px 14px;
+      border-radius: 10px;
+      white-space: nowrap;
+      transition: background .15s ease;
+    }
+    .win-compare-tip a:hover { background: #005A9E; }
 </style>
 </head>
 <body>
@@ -719,17 +926,52 @@ h1.hero em { font-style: italic; color: var(--win); }
     <span>Pedir por WhatsApp</span>
   </a>
 </header>
+
+<!-- MINI-BANNER CARRUSEL DE SEGURIDAD WINDOWS -->
+<div class="trust-ticker-wrap" aria-label="Garantías Windows JNxKeys">
+  <div class="trust-ticker-track" id="winTrustTrack">
+    <div class="trust-chip-card">
+      <div class="trust-chip-icon">🔑</div>
+      <div class="trust-chip-text">
+        <strong>Claves 100% originales</strong>
+        Activación online directa en servidores Microsoft
+      </div>
+    </div>
+    <div class="trust-chip-card">
+      <div class="trust-chip-icon">⚡</div>
+      <div class="trust-chip-text">
+        <strong>Entrega inmediata</strong>
+        Tu clave en minutos por WhatsApp o correo
+      </div>
+    </div>
+    <div class="trust-chip-card">
+      <div class="trust-chip-icon">🛡️</div>
+      <div class="trust-chip-text">
+        <strong>Garantía de activación</strong>
+        Reemplazo sin costo si no activa en tu PC
+      </div>
+    </div>
+    <div class="trust-chip-card">
+      <div class="trust-chip-icon">📲</div>
+      <div class="trust-chip-text">
+        <strong>Pago seguro en Perú</strong>
+        Yape, Plin o transferencia al instante
+      </div>
+    </div>
+  </div>
+</div>
+
 <div class="topnav">
     <button class="back-btn" onclick="window.location.href='/index.html'">← Inicio </button>
     <div class="step-pill">1 de 3</div>
   </div>
   <div class="dot-nav"><div class="d on"></div><div class="d"></div><div class="d"></div></div>
 
-  <!-- HERO GRID CON REPRODUCTOR DE TIKTOK WINDOWS -->
+  <!-- HERO GRID CON REPRODUCTOR OFICIAL DE TIKTOK WINDOWS -->
   <div class="hero-grid">
     <div class="hero-text-col">
-      <h1 class="hero">Licencias Windows 10 y 11 Pro<br><em>permanentes y originales.</em></h1>
-      <p class="hero-sub">🚀 <strong>Desbloquea el 100% de tu PC con licencias permanentes de por vida (un solo pago)</strong>. Claves OEM originales de Microsoft para Windows 10 y 11 Pro. Sin mensualidades, sin activadores de riesgo y con garantía de activación directa en servidores oficiales.</p>
+      <h1 class="hero">Licencias Windows 10 y 11 Pro<br><em>100% originales.</em></h1>
+      <p class="hero-sub">🚀 <strong>Activa tu PC sin marcas de agua ni riesgos de activadores</strong>. Claves OEM originales de Microsoft de pago único (válidas hasta formateo), entrega inmediata por WhatsApp y activación online garantizada.</p>
     </div>
 
     <div class="hero-tiktok-col">
@@ -739,22 +981,18 @@ h1.hero em { font-style: italic; color: var(--win); }
             <svg width="18" height="18" viewBox="0 0 24 24"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 11-2.89-2.89c.28 0 .54.04.79.1v-3.5a6.37 6.37 0 105.55 6.29V9a8.16 8.16 0 005.15 1.83V7.37a4.85 4.85 0 01-1.38-.68z"/></svg>
             @jnxkeys
           </div>
-          <span class="tiktok-badge-pill">TikTok Demo</span>
+          <span class="tiktok-badge-pill">TikTok Oficial</span>
         </div>
 
-        <div class="tiktok-player-box">
-          <div class="tiktok-play-icon">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
-          </div>
-          <div class="tiktok-video-title">Activación Windows 10 & 11 Pro</div>
-          <div class="tiktok-video-sub">Video oficial @jnxkeys · Ver tutorial</div>
-          <a class="tiktok-main-play-btn" href="https://www.tiktok.com/@jnxkeys" target="_blank">
-            ▶ Ver Canal en TikTok
-          </a>
-        </div>
+        <iframe
+          class="tiktok-embed-frame"
+          src="https://www.tiktok.com/embed/@jnxkeys"
+          title="TikTok oficial @jnxkeys — Windows 10 y 11 Pro"
+          allow="autoplay; encrypted-media;"
+          loading="lazy"></iframe>
 
         <a class="tiktok-channel-link" href="https://www.tiktok.com/@jnxkeys" target="_blank">
-          Ver canal @jnxkeys en TikTok ↗
+          Ver más videos en @jnxkeys ↗
         </a>
       </div>
     </div>
@@ -762,68 +1000,132 @@ h1.hero em { font-style: italic; color: var(--win); }
 
   <div class="grid-click-hint">💬 <span>Haz clic en cualquier plan para solicitar tu licencia al instante por WhatsApp</span></div>
 
-  <div class="prod-cards">
+  <div class="win-two-grid">
+
+    <!-- WINDOWS 10 PRO -->
     <div class="prod-card" id="windows-10" onclick="window.open('https://wa.me/51925244643?text=Deseo%20información%20de%20Windows%2010%20Pro', '_blank'); gtag('event','whatsapp_click',{product:'Windows',item:'Windows 10 Pro',location:'product_card'})">
-      <div class="card-top">
-        <div class="card-head">
-          <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
-            <div class="card-name">🪟 Windows 10 Pro</div>
-            <span style="font-size:10px; font-weight:800; background:#E2E8F0; color:#475569; padding:3px 8px; border-radius:6px; text-transform:uppercase;">Edición Pro</span>
+      <div>
+        <div class="win-head-row">
+          <div>
+            <div class="win-title">🪟 Windows 10 Pro</div>
+            <div class="win-sub">Licencia OEM · 1 PC Windows</div>
+          </div>
+          <div class="win-anchor">
+            <span class="win-anchor-lbl">Edición</span>
+            <span class="win-anchor-val">Pro</span>
           </div>
         </div>
-        <p class="card-desc">Sistema operativo estable y compatible con la mayoría de equipos, incluso los más antiguos. Ideal si tu PC no cumple los requisitos de Windows 11.</p>
-        <div class="feat-wrap">
-          <span class="feat">🖥️ Compatible con PCs antiguas</span>
-          <span class="feat">🔑 Licencia permanente</span>
-          <span class="feat">⚡ Entrega inmediata</span>
-          <span class="feat warn">⚠️ Sin soporte de Microsoft (desde oct. 2025)</span>
+        <div class="win-price-box">
+          <div><span class="win-save-pill">Pago único · Válida hasta formateo</span></div>
+          <div class="win-price-main"><span class="win-price-big">S/35</span><span class="win-price-period">pago único</span></div>
         </div>
+        <ul class="win-checklist">
+          <li><span class="chk">✓</span><span>Envío directo de clave por WhatsApp o correo</span></li>
+          <li><span class="chk">✓</span><span><strong>Funciones Pro:</strong> BitLocker, Escritorio Remoto y Hyper-V</span></li>
+          <li><span class="chk">✓</span><span>Compatible con PCs y laptops anteriores o actuales</span></li>
+          <li><span class="chk">✓</span><span>Windows Defender integrado y activación online</span></li>
+        </ul>
+        <div class="win-note-muted">💻 Ideal si tu equipo no requiere TPM 2.0 o prefieres Windows 10</div>
       </div>
-      <div class="price-row">
-        <div>
-          <div class="price-big"><sup>S/</sup>35</div>
-          <div style="font-size:11px; color:var(--muted); font-weight:600;">Pago único permanente</div>
-        </div>
-        <div style="display:flex; align-items:center; gap:8px;">
-          <button class="card-share-btn" type="button" aria-label="Compartir producto" onclick="event.stopPropagation(); shareProduct('Windows 10 Pro', 'S/35', 'windows-10')"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81 1.66 0 3-1.34 3-3s-1.34-3-3-3-3 1.34-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9c-1.66 0-3 1.34-3 3s1.34 3 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.16c-.05.21-.08.43-.08.65 0 1.61 1.31 2.92 2.92 2.92 1.61 0 2.92-1.31 2.92-2.92s-1.31-2.92-2.92-2.92z"/></svg></button>
-          <div class="card-select-pill">
-            Pedir por WhatsApp ↗
-          </div>
-        </div>
+      <div class="win-cta-row">
+        <button class="card-share-btn" type="button" aria-label="Compartir producto" onclick="event.stopPropagation(); shareProduct('Windows 10 Pro', 'S/35', 'windows-10')"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81 1.66 0 3-1.34 3-3s-1.34-3-3-3-3 1.34-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9c-1.66 0-3 1.34-3 3s1.34 3 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.16c-.05.21-.08.43-.08.65 0 1.61 1.31 2.92 2.92 2.92 1.61 0 2.92-1.31 2.92-2.92s-1.31-2.92-2.92-2.92z"/></svg></button>
+        <div class="win-cta-btn">Pedir Windows 10 Pro ↗</div>
       </div>
     </div>
 
+    <!-- WINDOWS 11 PRO -->
     <div class="prod-card top" id="windows-11-pro" onclick="window.open('https://wa.me/51925244643?text=Deseo%20información%20de%20Windows%2011%20Pro', '_blank'); gtag('event','whatsapp_click',{product:'Windows',item:'Windows 11 Pro',location:'product_card'})">
-      <div class="card-top">
-        <div class="card-head">
-          <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
-            <div class="card-name">🪟 Windows 11 Pro</div>
-            <div class="best-tag">⭐ Recomendado</div>
+      <div>
+        <div class="win-popular-ribbon">⭐ Recomendado · El más comprado</div>
+        <div class="win-head-row">
+          <div>
+            <div class="win-title">🪟 Windows 11 Pro</div>
+            <div class="win-sub">Licencia OEM · 1 PC Windows</div>
+          </div>
+          <div class="win-anchor">
+            <span class="win-anchor-lbl">Edición</span>
+            <span class="win-anchor-val">Pro</span>
           </div>
         </div>
-        <p class="card-desc">La versión más nueva de Windows, con más seguridad y funciones avanzadas de IA (Copilot). Confirma compatibilidad antes de comprar.</p>
-        <div class="feat-wrap">
-          <span class="feat hi">🆕 Última versión oficial</span>
-          <span class="feat hi">🔐 Mayor seguridad & Copilot</span>
-          <span class="feat">🔑 Licencia permanente</span>
-          <span class="feat">⚡ Entrega inmediata</span>
-          <span class="feat warn">⚠️ Requiere TPM 2.0</span>
+        <div class="win-price-box">
+          <div><span class="win-save-pill">Pago único · Válida hasta formateo</span></div>
+          <div class="win-price-main"><span class="win-price-big" style="color:#0078D4;">S/40</span><span class="win-price-period">pago único</span></div>
         </div>
+        <ul class="win-checklist">
+          <li><span class="chk">✓</span><span>Envío directo de clave por WhatsApp o correo</span></li>
+          <li><span class="chk">✓</span><span><strong>Última versión oficial</strong> con Copilot y diseño moderno</span></li>
+          <li><span class="chk">✓</span><span><strong>Funciones Pro:</strong> BitLocker, Escritorio Remoto y Sandbox</span></li>
+          <li><span class="chk">✓</span><span>Actualizaciones de seguridad Microsoft activas</span></li>
+        </ul>
+        <div class="win-note-muted">🛡️ Requiere equipo compatible con TPM 2.0 (te ayudamos a verificarlo)</div>
       </div>
-      <div class="price-row" style="background:var(--win-light); border-top-color:rgba(0,120,212,0.2);">
-        <div>
-          <div class="price-big" style="color:var(--win);"><sup>S/</sup>40</div>
-          <div style="font-size:11px; color:var(--win); font-weight:700;">Pago único permanente</div>
-        </div>
-        <div style="display:flex; align-items:center; gap:8px;">
-          <button class="card-share-btn" type="button" aria-label="Compartir producto" onclick="event.stopPropagation(); shareProduct('Windows 11 Pro', 'S/40', 'windows-11-pro')"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81 1.66 0 3-1.34 3-3s-1.34-3-3-3-3 1.34-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9c-1.66 0-3 1.34-3 3s1.34 3 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.16c-.05.21-.08.43-.08.65 0 1.61 1.31 2.92 2.92 2.92 1.61 0 2.92-1.31 2.92-2.92s-1.31-2.92-2.92-2.92z"/></svg></button>
-          <div class="card-select-pill" style="background:var(--win); color:#FFF; border-color:var(--win);">
-            Pedir por WhatsApp ↗
-          </div>
-        </div>
+      <div class="win-cta-row">
+        <button class="card-share-btn" type="button" aria-label="Compartir producto" onclick="event.stopPropagation(); shareProduct('Windows 11 Pro', 'S/40', 'windows-11-pro')"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81 1.66 0 3-1.34 3-3s-1.34-3-3-3-3 1.34-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9c-1.66 0-3 1.34-3 3s1.34 3 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.16c-.05.21-.08.43-.08.65 0 1.61 1.31 2.92 2.92 2.92 1.61 0 2.92-1.31 2.92-2.92s-1.31-2.92-2.92-2.92z"/></svg></button>
+        <div class="win-cta-btn">Pedir Windows 11 Pro ↗</div>
       </div>
     </div>
+
   </div>
+
+  <a href="/opiniones/" class="reviews-footer-badge">⭐ Clientes satisfechos en todo Perú (+50 usuarios activos · +2 años) · Ver opiniones ↗</a>
+
+  <!-- COMPARATIVA WINDOWS 10 PRO VS WINDOWS 11 PRO -->
+  <section class="win-compare-card" aria-label="Comparativa rápida Windows 10 Pro vs Windows 11 Pro">
+    <div class="win-compare-head">
+      <h2>📊 ¿Windows 10 Pro o Windows 11 Pro?</h2>
+      <p>Elige la versión exacta para tu PC o laptop en 10 segundos.</p>
+    </div>
+
+    <div class="win-compare-scroll">
+      <table class="win-compare-table">
+        <thead>
+          <tr>
+            <th>Característica</th>
+            <th class="col-w11">
+              Windows 11 Pro ⭐
+              <span class="cmp-sub-price">S/ 40 · Recomendado</span>
+            </th>
+            <th>
+              Windows 10 Pro
+              <span class="cmp-sub-price">S/ 35 · Clásico estable</span>
+            </th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Modalidad</td>
+            <td class="col-w11"><strong>Pago único</strong> (válida hasta formateo)</td>
+            <td><strong>Pago único</strong> (válida hasta formateo)</td>
+          </tr>
+          <tr>
+            <td>Requisitos de PC</td>
+            <td class="col-w11">Equipos con <strong>TPM 2.0</strong> (generalmente 2018+)</td>
+            <td>PCs y laptops anteriores o actuales (sin TPM 2.0)</td>
+          </tr>
+          <tr>
+            <td>Soporte Microsoft</td>
+            <td class="col-w11"><span class="cmp-yes">✓ Actualizaciones continuas y Copilot</span></td>
+            <td>Sistema maduro y estable para software legado</td>
+          </tr>
+          <tr>
+            <td>Funciones Pro</td>
+            <td class="col-w11">BitLocker, Escritorio Remoto, Hyper-V, Sandbox</td>
+            <td>BitLocker, Escritorio Remoto, Hyper-V</td>
+          </tr>
+          <tr>
+            <td>Ideal para…</td>
+            <td class="col-w11"><strong>Equipos modernos</strong> de trabajo, estudio y gaming con máxima seguridad</td>
+            <td><strong>PCs de oficina o equipos anteriores</strong> que priorizan compatibilidad y fluidez</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="win-compare-tip">
+      <div><strong>💡 ¿No sabes si tu PC soporta Windows 11?</strong> Escríbeme el modelo de tu laptop o procesador y te confirmo en 1 minuto cuál te conviene activar.</div>
+      <a href="https://wa.me/51925244643?text=Hola%20JNxKeys,%20quiero%20saber%20si%20mi%20PC%20es%20compatible%20con%20Windows%2011%20Pro%20o%20me%20conviene%20Windows%2010%20Pro" target="_blank" onclick="gtag('event','whatsapp_click',{product:'Windows',item:'Comparativa_Asesoria',location:'compare_table'})">Consultar compatibilidad ↗</a>
+    </div>
+  </section>
 
   <div class="feat-section grid-2col">
     <div class="feat-title">¿Qué incluye?</div>
@@ -1199,6 +1501,18 @@ function switchPaymentTab(type) {
     if (yapeBtn) yapeBtn.classList.remove('active');
   }
 }
+
+(function initWinTrustCarousel() {
+  const track = document.getElementById('winTrustTrack');
+  if (!track || window.innerWidth >= 768) return;
+  let idx = 0;
+  setInterval(() => {
+    const cards = track.querySelectorAll('.trust-chip-card');
+    if (!cards.length) return;
+    idx = (idx + 1) % cards.length;
+    track.scrollTo({ left: cards[idx].offsetLeft - track.offsetLeft, behavior: 'smooth' });
+  }, 2400);
+})();
 </script>
 <script src="/assets/js/ad-loader.js"></script>
     <script src="/assets/js/jnx-telemetry.js"></script>
